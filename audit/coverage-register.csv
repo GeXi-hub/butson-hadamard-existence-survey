@@ -1,0 +1,31 @@
+id,2026-12-24_status,scope,comparators
+BH-001,partial_direct_and_implied,"q=3,7 covered; q=27 BH tensor implication; general prime-phase/GH family no direct match",Dawson index 4; https://hexagonmath.org/2612.01002v1; https://arxiv.org/abs/2609.40311; Scarpis CHM not BH
+BH-002,partial_known_deduction_and_candidates,12 explicit finite fields; q=27 full GH and BH implied by Dawson 1985 via group quotient; other cases not exhaustively compared,https://hexagonmath.org/2612.01003v1; https://arxiv.org/abs/2404.09040; https://doi.org/10.1016/0378-3758(85)90030-8
+BH-003,partial_method_and_large_range,q≥23 exact sufficient threshold not matched; Paley section at q=127 and high-field theorem cover parts,https://hexagonmath.org/2612.01003v1; https://github.com/sashakolpakov/butson_towers
+BH-004,partial_method_and_large_range,q≥71 exact sufficient threshold not matched; large-field Paley coverage,https://hexagonmath.org/2612.01003v1; https://github.com/sashakolpakov/butson_towers
+BH-005,partial_method_and_large_range,q≥271 exact sufficient threshold not matched; large-field Paley coverage,https://hexagonmath.org/2612.01003v1; https://github.com/sashakolpakov/butson_towers
+BH-006,qualitative_known_effective_candidate,qualitative existence known; displayed effective bounds not directly matched,https://doi.org/10.1016/0097-3165(94)90043-4
+BH-007,qualitative_known_effective_candidate,qualitative existence known; displayed subexponential exponent not directly matched,https://doi.org/10.1016/0097-3165(94)90043-4
+BH-008,partial_direct,"p≥47 covered; p=11,17,19,23,29,31,37,41,43 candidate",https://hexagonmath.org/2612.01003v1; https://arxiv.org/abs/2404.09040
+BH-009,partial_direct_and_construction,q≥47 except49 covered by Paley; q=27 full GH and BH already implied by Dawson quotient; q=49 and remaining smaller q not exhaustively compared,https://hexagonmath.org/2612.01003v1; https://doi.org/10.1016/0378-3758(85)90030-8
+M-001,model_only_no_direct_match,Walsh model lower bound not global impossible,https://github.com/sashakolpakov/butson_towers
+M-002,model_only_no_direct_match,16 model minimum 23 not general minimum,https://hexagonmath.org/2612.01003v1
+M-003,model_only_no_direct_match,32 model minimum 71 not general minimum,https://github.com/sashakolpakov/butson_towers
+M-004,model_only_no_direct_match,64 model interval 107–271 not general minimum,https://github.com/sashakolpakov/butson_towers
+BHR-001,restricted_no_direct_match,normalized core not whole developed matrix,https://github.com/acprk/butson-hadamard-prime-once
+BHR-002,abelian_implied_nonabelian_not_matched,r=3 divides 12p exactly once; abelian theorem implies cases; row-sum argument classical,https://github.com/acprk/butson-hadamard-prime-once
+BHR-003,restricted_no_direct_match,quotient counting condition; no explicit matching theorem found,https://github.com/acprk/butson-hadamard-prime-once
+BHR-004,restricted_no_direct_match,quadratic block conditions exact hypothesis; Gauss sums known,https://github.com/acprk/butson-hadamard-prime-once
+BHR-005,restricted_no_direct_match,group algebra homogeneous equivalence,https://github.com/acprk/butson-hadamard-prime-once
+BHR-006,restricted_no_direct_match,SL2 generation; auxiliary finite checks rerun,https://github.com/acprk/butson-hadamard-prime-once
+BHR-007,restricted_no_direct_match,projective pairing; finite auxiliary checks rerun,https://github.com/acprk/butson-hadamard-prime-once
+BHR-008,restricted_computer_assisted_source_dependency,"fixed QMOA7 model; fresh full finite rerun passes; analytic reduction references original manuscript appendix, not independently rederived in full; BH(4,10) existence not new",fixed model; no matching public source found
+BH-010,partial_known_method_and_large_range,"q≡1 mod20 q≥421 plus 179,241,281; 9487 finite sections; high range already implied/covered by Paley general sufficient theorem",https://hexagonmath.org/2612.01003v1
+BHC-001,kernel/code and Diţă theory known; exact decomposition candidate,"BH(p^n,p)",BH27/README.md §1
+BHC-002,direct_covered Aalto catalogue,ordinary monomial equivalence,BH27/README.md §2
+BHC-003,no_direct_match_bounded; cocyclic 16 is different,restricted subclass,BH27/README.md §§3–4
+BHC-004,no_direct_match_bounded,restricted subclass,OneSide/README.md §§1–4
+BHC-005,no_direct_match_bounded,restricted subclass; derived from BHC-003–004,OneSide/README.md §4
+BHC-006,known existence; exact count candidate,"odd prime p; p=3,5,7: 3,124300,37251906368255551301",BH27/README.md §6
+BHC-007,known existence; switching method known; specific count candidate,odd prime p; p=3 gives 4; p=5 gives 30; p=7 gives 952,OneSide/README.md §§5–6
+BHC-008,no_direct_match_bounded; best previously known lower bound not established,"lower bound, not complete classification",OneSide/README.md §6

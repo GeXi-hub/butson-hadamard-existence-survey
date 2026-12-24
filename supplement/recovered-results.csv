@@ -1,0 +1,9 @@
+id,scope,conclusion,coverage_status,proof
+BHR-001,normalized group-developed core,"p=5,7,13: no such core",candidate_restricted,supplement/quadratic-blocks/group-and-quadratic.tex
+BHR-002,whole group-developed matrix,"p=5,7 all groups; p=13 quotient 13",abelian_implied_known_nonabelian_not_matched,supplement/quadratic-blocks/group-and-quadratic.tex
+BHR-003,quotient model,"mp; m even <p+1; 2^a=-1 mod p; quotient p",restricted_candidate,supplement/quadratic-blocks/group-and-quadratic.tex
+BHR-004,quadratic blocks,"B nonzero; real signs; permutation and discriminant restrictions; no difference-only blocks",restricted_candidate,supplement/quadratic-blocks/group-and-quadratic.tex
+BHR-005,homogeneous quadratic blocks,SL2 group algebra equivalence,restricted_candidate,supplement/quadratic-blocks/SL2-generation.tex
+BHR-006,quadratic blocks,SL2 generation of large subarray,restricted_candidate,supplement/quadratic-blocks/SL2-generation.tex
+BHR-007,quadratic blocks p=13,at most four paired rows or columns; at least eight distinct sequences,restricted_candidate,supplement/quadratic-blocks/projective-pairing.tex
+BHR-008,4x4 Butson fixed complete-frequency model,"37 dephased 5-exponent candidates; 18 legitimate templates; 162 relatives; n^3+33n-55 external relative candidates; at most eight labels attainable; up to 200 conditional states",source_era_computer_assisted_model_only,supplement/qmoa7-fixed-frequency/README.md

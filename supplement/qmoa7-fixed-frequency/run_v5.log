@@ -1,0 +1,15 @@
+Counter({2: 581, 1: 59, 4: 48, 8: 1}) Counter({2: 382, 4: 36, 8: 1})
+6 18
+162
+37 49 Counter({1: 48, 2: 1})
+33 0
+Counter({0: 264, 64: 264}) Counter({1: 32, 2: 1})
+PASS: exact list of 33 lines
+intersections: 51 duplicate occurrences, 4 row points
+triangle graph checks passed
+low shifts checked 912
+no coincident projected lines or lines through zero
+all 526 regular pairs, 2 exceptional pairs and 33 mixed cases passed
+accepted 35468232 high shifts up to sign 17728692
+maximum high-shift candidates 4
+PASS

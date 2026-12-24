@@ -1,0 +1,254 @@
+\section{指标为16、32和64的存在性}
+\subsection{分组与酉分解}
+以下均设 $q$ 为奇素数幂，$\chi$ 为 $\F_q$ 上的二次特征。记 $D(v)=\operatorname{diag}(v,1)$，固定非平方元 $\eta$。对于任意非平凡加法特征 $\psi$，采用文献\cite{K8}第2节及附录A中已证明乘法公式的 Weil 表示 $\rho_\psi$。若 $G=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\in\mathrm{SL}_2(\F_q)$，则
+\[
+\rho_\psi(G)_{x,y}=
+\begin{cases}
+\displaystyle\frac{\chi(B)}{\sqrt q\,\gamma_\psi}
+\psi\left(\frac{Dx^2-2xy+Ay^2}{2B}\right),&B\ne0,\\[3pt]
+\chi(A)\psi(Cx^2/(2A))\,\mathbf 1_{y=x/A},&B=0,
+\end{cases}
+\]
+其中 $\gamma_\psi=q^{-1/2}\sum_z\psi(z^2/2)$，$|\gamma_\psi|=1$。各算子均酉且 $\rho_\psi(GG')=\rho_\psi(G)\rho_\psi(G')$。
+
+\begin{lemma}\label{lem:walsh}
+设 $W=(w_{ij})$ 为 $h$ 阶实 Hadamard 矩阵（允许 $h=1,2$），$L,R\ge0$。有非零行向量 $r_{i,d,f}$ 和列向量 $z_{j,s,l}$，其中 $d\in\{0,1\}^L,s\in\{0,1\}^R,f,l\in\{0,1\}$，各组内的射影方向互异，且
+\[
+\chi(r_{i,d,f}z_{j,s,l})=w_{ij}.
+\]
+对每个行侧层 $t$，存在依赖 $i,d_{>t}$ 的可逆矩阵 $J_t$，其行列式为固定的 $\alpha_t$；右乘 $J_t$ 将相应子组中的方向置换，比例系数的二次特征为 $(-1)^{d_t}$，且不改变高位 $d_{>t}$。列侧类似有依赖 $j,s_{>t}$ 的 $K_t$，行列式为固定的 $\beta_t$，左乘比例符号为 $(-1)^{s_t}$。则存在 $\GH(2^{L+R+2}hq;\operatorname{EA}(q))$。
+\end{lemma}
+\begin{proof}
+由输入外指标 $(l,s,j,u,w)$ 到输出外指标 $(a,b,i,d,f)$，依次实施
+\[
+l\to a,\quad s_1\to b_1,\ldots,s_R\to b_R,\quad
+j\to i,\quad u_L\to d_L,\ldots,u_1\to d_1,\quad w\to f.
+\]
+中间 $j\to i$ 使用 $h^{-1/2}W$，其他变化使用归一化二阶 Walsh 矩阵。相邻变换之间允许施加由当时可见标签决定的 $\mathrm{SL}_2$ 算子。固定输入和输出，路径唯一，实变换系数为
+\[
+(2^{L+R+2}h)^{-1/2}w_{ij}(-1)^{al+b\cdot s+d\cdot u+fw}.
+\]
+在 $s_t\to b_t$ 之后施加 $K_t^{b_t}$，在 $u_t\to d_t$ 之前施加 $J_t^{u_t}$，但须将其行列式归一化。令
+\[
+P=D(\eta^{a+w}\prod_t\beta_t^{b_t}),\qquad
+Q=D(\eta^{-a-w}\prod_t\alpha_t^{u_t}).
+\]
+从累计矩阵 $Q^{-1}=D(v)$ 出发，每个原因子 $F$ 改为
+$D(v\det F)^{-1}F D(v)$，再将累计矩阵更新为 $D(v\det F)$。归一化因子的行列式为1，由望远镜消去知中央乘积为
+\[
+P^{-1}J_1^{u_1}\cdots J_L^{u_L}K_R^{b_R}\cdots K_1^{b_1}Q^{-1}.
+\]
+累计量只依赖已出现的 $b_t$ 和尚未替换的 $u_t$，故每一步均可实施。
+
+为补全两端，固定 $j,s$，令 $Z=(z_{j,s,0},z_{j,s,1})$，并置
+$C_0=D(\eta^{-w}\prod_t\alpha_t^{u_t})Z$。
+在第一次 Walsh 变换之前，将 $C_0$ 的第 $l$ 列补成行列式为1的矩阵的第二列；之后左乘
+\[
+S_0=QZ\operatorname{diag}(1,\eta^a)C_0^{-1}.
+\]
+因 $\det S_0=1$ 且 $C_0$ 不读 $a$，该端合成第二列为 $\eta^{al}Qz_{j,s,l}$。
+
+在行侧固定 $i,d$，以 $r_{i,d,0},r_{i,d,1}$ 为行组成可逆矩阵 $M$。令 $E_0=D(\eta^a\prod_t\beta_t^{b_t})$。在最后一次 Walsh 变换之前施加
+\[
+S_1=(ME_0)^{-1}\operatorname{diag}(1,\eta^{-w})MP;
+\]
+其行列式为1。在变换 $w\to f$ 后，将 $r_{i,d,f}E_0$ 补为行列式1的矩阵的第一行。于是行侧合成第一行为 $\eta^{-fw}r_{i,d,f}P$，这里 $E_0$ 不依赖已被替换的 $w$。
+
+沿路径合成的 $G$ 的右上角为
+\[
+ B=\eta^{al-fw}r_{i,d,f}J_1^{u_1}\cdots J_L^{u_L}
+ K_R^{b_R}\cdots K_1^{b_1}z_{j,s,l}.
+\]
+两侧依次从低层作用到高层，各层读取的高位尚未改变。因此 $B\ne0$，且
+\[
+\chi(B)=w_{ij}(-1)^{al+b\cdot s+d\cdot u+fw},
+\]
+恰好消去实变换的符号。用 $\rho_\psi$ 实现每个域矩阵后，整个乘积酉，其元素为
+\[
+(2^{L+R+2}hq)^{-1/2}\gamma_\psi^{-1}\psi(E),
+\qquad E=\frac{Dx^2-2xy+Ay^2}{2B}.
+\]
+此指数不依赖 $\psi$。应用引理\ref{lem:char}即得结论。
+\end{proof}
+
+\begin{lemma}\label{lem:four}
+令 $v_1,v_2,v_3,v_4$ 为四个互异射影方向的代表，记 $[i,j]=\det(v_i,v_j)$。当 $q\equiv1\pmod4$ 时，定义
+\[
+(m_1,m_2,m_3)=
+(\chi([1,2][3,4]),\chi([1,3][2,4]),\chi([1,4][2,3])).
+\]
+若三符号不全相等，称此四元组为混合的。当 $q\equiv3\pmod4$ 时任意四元组、当 $q\equiv1\pmod4$ 时任意混合四元组，均可用作引理\ref{lem:walsh}的一层分组，行列式可指定为任意 $\nu$ 满足 $\chi(-\nu)=-1$。此外，当 $q\equiv1\pmod4$ 且给定代表满足 $m_1+m_2+m_3<0$ 时，也可指定行列式为1。
+\end{lemma}
+\begin{proof}
+将前三方向化为 $\infty,0,1$，可直接构造实现三个双换位的射影对合；它们与恒等变换组成 Klein 四元群。对于交换 $(1,2),(3,4)$ 的矩阵 $T$，设各方向比例为 $a,b,c,d$。非标量对合的迹为0，故 $T^2=-\det(T)I$，从而 $ab=cd=-\det T$。当 $q\equiv1\pmod4$ 时，对向量对 $(v_1,v_3),(v_1,v_4)$ 分别取行列式得
+$\chi(ac)=\chi(\det T)m_2$、$\chi(ad)=\chi(\det T)m_3$，于是 $\chi(-\det T)=m_2m_3$。
+混合时选择剩余两配对符号相反的双换位。当 $q\equiv3\pmod4$ 时，行列式平方类是该四元群到阶2群的同态，核中有非恒等双换位，满足 $\chi(-\det T)=-1$。此时每对比例符号一正一负。最后，对于 $m_1+m_2+m_3<0$，选择剩余两个配对符号均为负的双换位；其行列式为平方，$\chi(ac)=-1$，两对之间的比例符号相反。以上均为两个正号及两个负号。按比例符号重新编号，再乘适当标量，即可使行列式为所需固定值；如果标量为非平方元，则交换两种编号。行向量的右乘情形由转置得到。
+\end{proof}
+
+若一个向量组从两个互异方向开始，逐层用 $T_t$ 复制前一层整组，且 $T_t^2=\lambda_t I$、$\chi(\lambda_t)=-1$，所有方向互异，则它满足引理\ref{lem:walsh}的分层条件：每层两份拷贝上的比例分别为1与 $\lambda_t$，低层在高层复制内用相应共轭矩阵作用，行列式不变。
+
+\subsection{射影点集的计数}
+在 $\mathbb P^1(\F_q)$ 上取非零代表。不能包含任何混合四元组的点集（$q\equiv1\pmod4$）称为坏集。坏集 $S$ 的大小满足
+\begin{equation}\label{eq:badsize}
+|S|\le1+\sqrt q.
+\end{equation}
+事实上，将其中一点化为 $\infty$，包含该点的任意四元组三个配对符号全等，故其余仿射点两两之差的二次特征为同一符号（$|S|\le3$ 时界显然）。通过选择无穷远代表，可使整个子矩阵的非对角元素同为该符号。射影矩阵 $(\chi([v_i,v_j]))$ 对称且平方为 $qI$：每行平方和为 $q$，两不同行的交叉和将两个零点化为 $0,\infty$ 后为零。因此其主子矩阵谱范数不超过 $\sqrt q$，而上述常符号子矩阵有特征值绝对值 $|S|-1$，即得式\eqref{eq:badsize}。
+
+以下称 $q\equiv3\pmod4$ 的任意四元组和 $q\equiv1\pmod4$ 的混合四元组为合格。均匀抽取有序互异四元组，合格概率至少为
+\[
+\alpha=1-\frac{q+1}{4(q-2)}\quad(q\equiv1\pmod4).
+\]
+这是因为前三个点可化为 $\infty,0,1$，不合格要求第四点的两个特征取指定值，展开指示函数并用 $\sum_u\chi(u(u-1))=-1$，满足的点至多 $(q+1)/4$。$q\equiv3\pmod4$ 可取 $\alpha=1$。
+
+\begin{lemma}\label{lem:moment}
+设 $W$ 为 $h$ 阶实 Hadamard 矩阵。独立均匀选取 $h$ 个有序合格行四元组，并对各代表独立乘以平方类均匀的非零标量。记 $N_j$ 为交叉符号恰为 $W$ 的第 $j$ 列、每个符号连续重复4次（允许全列反号）的射影列点数。若 $q\ge15$，则
+\[
+\mathbb E N_j=\mu=(q+1)a_0^h2^{1-4h},\qquad
+\operatorname{Var}(N_j)\le\mu,\qquad a_0=\frac{q-3}{q+1}.
+\]
+\end{lemma}
+\begin{proof}
+单点避开各组的概率为 $a_0^h$，随机符号命中指定模式模整体反号的概率为 $2^{1-4h}$，得期望。固定两不同列点 $y,z$，考虑某行组避开它们的条件分布，记 $e_i=\chi((v_i y)(v_i z))$（行列乘积）。射影不变性允许先固定合格四元组，再对其外的有序 $y,z$ 平均。对于两个指定行形式，其特征乘积在射影直线上的总和为0，排除另外两个点后绝对值至多2；四个形式的乘积总和绝对值至多 $2\sqrt q$，由二次特征 Weil 界（将一个根移至无穷远点）得到。于是
+\[
+\mathbb E(e_ie_j)\le\frac{7-q}{(q-3)(q-4)},\quad
+\mathbb E(e_1e_2e_3e_4)\le\frac{3q+3}{(q-3)(q-4)}.
+\]
+这是由对长度 $q-3$ 的符号序列计算不同位置乘积平均值 $((\sum f)^2-(q-3))/((q-3)(q-4))$ 得到的。四个符号全等的概率至多
+$[1+(45-3q)/((q-3)(q-4))]/8\le1/8$。固定 $y,z$ 的射影变换可选取特征值比为非平方元，从而将四个 $e_i$ 同时变号，合格性不变。故全正与全负的条件概率各至多 $1/16$。
+单组避开两点的概率为 $(q-3)(q-4)/(q(q+1))\le a_0^2$。两个列点同时命中要求各组的四个 $e_i$ 同为一个全局符号，且随机行符号命中第一列。因此两点同时命中的概率至多
+$2^{1-4h}\cdot 2(a_0^2/16)^h=(a_0^h2^{1-4h})^2$。
+各点指示变量的协方差非正，方差不超过期望。
+\end{proof}
+
+\begin{lemma}\label{lem:badmoment}
+设 $q\equiv1\pmod4$，$\ell\ge4$，$Y_j$ 为第 $j$ 个列类中的有序坏 $\ell$ 元组数。令
+$B_s=(s-3)2^{s-2}+1$，$g_s=1+B_s/\sqrt q$，
+$D_\ell=(\ell-1)(\ell-2)/2-1$。则
+\begin{equation}\label{eq:upperbad}
+\frac{\mathbb EY_j}{\mu^\ell}
+\le a_0^{-h\ell}\alpha^{-h}2^{-D_\ell}
+\left(\prod_{s=3}^{\ell-1}g_s\right)g_\ell^{4h}.
+\end{equation}
+若第 $j$ 个列类成为坏集的概率至少为 $1/h$，且以下各因子为正，则
+\begin{equation}\label{eq:lowerbad}
+\frac{\mathbb EY_j}{\mu^\ell}\ge
+\frac1h\prod_{i=0}^{\ell-1}
+\left(1-\sqrt{(h-1)/\mu}-i/\mu\right).
+\end{equation}
+\end{lemma}
+\begin{proof}
+坏元组的首点化为无穷远，其余点的所有差具有同一二次特征。选完前三个点后，再增加一个点时，需满足 $s-1$ 个指定符号；展开指示函数，由 Weil 界，选择数至多 $(q+1)g_s/2^{s-1}$，其中误差系数为
+\[
+\sum_{j=2}^{s-1}\binom{s-1}{j}(j-1)=B_s.
+\]
+故坏有序元组数至多 $(q+1)^\ell2^{-D_\ell}\prod_{s=3}^{\ell-1}g_s$。
+对固定坏元组，行方向按交叉特征模式模整体反号分为 $2^{\ell-1}$ 类（排除零因子）；同样的特征和估计表明，各类大小至多 $(q+1)g_\ell/2^{\ell-1}$。要使所有列点命中同一目标，全部行方向须落在一个类别中。未经合格条件限制的随机四元组落在比例为 $b$ 的类中的概率至多 $b^4$；条件化后至多 $b^4/\alpha$。再计入随机行符号命中的概率 $2^{1-4h}$，并对所有类别和坏元组求和，除以 $\mu^\ell$ 即得式\eqref{eq:upperbad}。
+
+设坏集事件 $A$ 的概率为 $P\ge1/h$。由方差界及 Cauchy--Schwarz，
+$\mathbb E(N_j\mid A)\ge\mu-\sqrt{\mu(1-P)/P}\ge\mu-\sqrt{(h-1)\mu}$。
+在 $A$ 上，$Y_j=(N_j)_\ell$。下降阶乘 $(x)_\ell$ 在 $x\ge\ell-1$ 上凸，在其左侧零延拓仍凸；对整数 $N_j$ 该函数正确计数。条件 Jensen 不等式与 $P\ge1/h$ 即给出式\eqref{eq:lowerbad}。
+\end{proof}
+
+\subsection{三个统一门槛的证明}
+\begin{theorem}\label{thm:16_32_64}
+设 $q$ 为奇素数幂。若下列条件之一成立，则存在 $\GH(hq;\operatorname{EA}(q))$：
+\[
+(h,q)=(16,q),\ q\ge23;\qquad
+(32,q),\ q\ge71;\qquad
+(64,q),\ q\ge271.
+\]
+\end{theorem}
+\begin{proof}
+\noindent\textbf{(1) 指标16。}
+选取四个合格行方向。其余 $q-3$ 个列方向的交叉符号模整体反号分为至多8类。
+若 $q\equiv3\pmod4$ 且 $q\ge31$，某类至少有4点；若 $q\equiv1\pmod4$ 且 $q\ge89$，由 $(q-3)/8>1+\sqrt q$ 和式\eqref{eq:badsize}，某类含混合四元组。调整行与列代表的平方类，使交叉符号全正；混合性在代表变换下不变。由引理\ref{lem:four}和\ref{lem:walsh}取 $h=1,L=R=1$ 即得矩阵。
+
+当 $q=23$，取两行 $(1,0),(0,1)$，由两列 $(1,3)^\top,(1,9)^\top$ 出发依次用
+\[
+\begin{pmatrix}3&1\\13&20\end{pmatrix},\qquad
+\begin{pmatrix}16&12\\15&7\end{pmatrix}
+\]
+复制整组。两矩阵行列式为1、平方为 $-I$，最终八个方向互异，坐标皆为非零平方。使用引理\ref{lem:walsh}的 $h=1,L=0,R=2$。其余未被解析范围覆盖的全部域见表\ref{tab:16cert}。行形式为 $1,y,y-1,y-t$，交叉特征逐行恒定；$q\equiv1\pmod4$ 时两组均混合。附带程序逐条验证。
+\begin{table}[htbp]\centering\small
+\caption{指标16的补充证书}\label{tab:16cert}
+\begin{tabular}{rrlrrl}\toprule
+$q$&$t$&列点&$q$&$t$&列点\\\midrule
+25&7&12,15,17,24&27&3&6,7,8,19\\
+29&2&4,13,16,20&37&2&7,16,21,25\\
+41&3&2,5,21,40&49&9&2,3,7,8\\
+53&2&7,10,16,25&61&2&5,14,15,16\\
+73&5&2,3,4,9&81&3&2,10,16,21\\\bottomrule
+\end{tabular}
+\end{table}
+扩域整数编码为 $\sum_j a_jp^j$ 代表 $\sum_j a_jX^j$，所用关系依次为 $X^2=3$（25）、$X^3=X+1$（27）、$X^2=-1$（49）和 $X^4=X+1$（81）。
+
+\noindent\textbf{(2) 指标32。}
+在引理\ref{lem:moment}取 $h=2$，$W$ 为二阶实 Hadamard 矩阵，$\mu\ge(q-7)/128$。
+若 $q\equiv3\pmod4$ 且 $q\ge2048$，则 $\mu>15$，由单侧 Chebyshev 不等式 $\Pr(N_j\le3)\le\mu/(\mu+(\mu-3)^2)<1/2$。若 $q\equiv1\pmod4$ 且 $q\ge25600$，令 $t=\sqrt q\ge160$。由 $x-\sqrt x$ 在 $x\ge1$ 上递增且 $\mu\ge(q-7)/128$，有
+\[
+\mu-\sqrt\mu-1-\sqrt q\ge
+\frac{t^2}{128}-\frac{11t}{10}-\frac{135}{128}>0.
+\]
+最后一式在 $t=160$ 时为正且随 $t$ 增大递增。因此坏集事件由式\eqref{eq:badsize}和单侧 Chebyshev 不等式得概率小于 $1/2$。两分支均由并集界可同时从两目标列类选出合格四元组；调整整列符号后得到交叉符号 $W\otimes J_4$，$J_4$ 为全一矩阵。不同组不可能有重复方向（否则 $W$ 的不同行或列成比例）。取引理\ref{lem:walsh}的 $h=2,L=R=1$。
+
+有限区间使用附带的 GH32 点集文件：$q\equiv3\pmod4$ 的 $71\le q<2048$，及 $q\equiv1\pmod4$ 的 $89\le q<25600$，共1589个域。每记录为两组各四个行点与列点。核验器验证域的不可约性、方向互异、调整后的交叉特征 $W\otimes J_4$；在 $q\equiv1\pmod4$ 时检查每个组的调整后配对符号和为负，可统一选择行列式1。另两域的记录如下，分号分组：
+\[
+\begin{array}{c|l|l}
+q&\text{行点}&\text{列点}\\\hline
+73&\infty,0,1,5;21,30,50,70&12,18,27,48;16,35,61,64\\
+81&\infty,0,1,9;15,29,49,54&14,16,51,52;26,53,58,68
+\end{array}
+\]
+这两条所有组均混合，故可统一指定非平方行列式。编码与指标16部分一致。程序独立枚举预期域阶并逐条核对，不使用经验外推。
+
+\noindent\textbf{(3) 指标64。}
+先设 $q\equiv3\pmod4$ 且 $q\ge98500$。无不动点射影对合在 $q+1$ 个点上给出 $(q+1)/2$ 对互不相交的匹配。固定一点，它在均匀无不动点对合下的像均匀分布于其余 $q$ 点（射影变换的点稳定子传递作用于其余点），故任意一对被匹配的概率为 $1/q$。先取一个此类对合的四对点为八行；其余点分为至多 $128$ 个符号类，某类大小 $N\ge(q-7)/128$。一个均匀对合在该类内完整匹配的点对数的期望为 $\binom N2/q>3$，因为
+\[
+\frac{(q-7)(q-135)}{2\cdot128^2q}>3\quad(q\ge98500).
+\]
+故某对合在该类中有四个完整匹配，取为八列。调节代表使交叉特征全正。无不动点对合的迹零代表 $T$ 满足 $\chi(-\det T)=-1$，否则 $T^2=-\det T I$ 有平方根并产生域内不动方向。每对比例符号一正一负；外层按符号分组，内层各四点使用引理\ref{lem:four}。取引理\ref{lem:walsh}的 $h=1,L=R=2$。
+
+若 $q\equiv1\pmod4$ 且 $q\ge1100000$，在引理\ref{lem:moment}取 $h=4$，$W$ 为四阶实 Hadamard 矩阵，并在引理\ref{lem:badmoment}取 $\ell=7$。在实数阈值 $Q=1100000$，记 $m=1048\le\sqrt Q$，$\mu_0=(Q-15)/2^{15}$。由 Bernoulli 不等式 $\mu\ge(q-15)/2^{15}\ge\mu_0$。式\eqref{eq:upperbad}右端随 $q$ 增大不增，以 $q=Q$、$\sqrt Q$ 下界 $m$ 代入，有严格有理数上界
+\[
+\left(\frac{Q+1}{Q-3}\right)^{28}
+\left(1-\frac{Q+1}{4(Q-2)}\right)^{-4}
+2^{-14}\prod_{s=3}^{6}(1+B_s/m)(1+B_7/m)^{16}
+<\frac{14}{10000}.
+\]
+若坏集事件的概率至少为 $1/4$，由于 $3/\mu_0<9/100$，式\eqref{eq:lowerbad}右端大于
+\[
+\frac14\prod_{i=0}^{6}(1-3/10-i/\mu_0)>\frac{75}{10000}.
+\]
+这两个纯有理数不等式可直接乘分母核验，也由附带程序精确检查。矛盾，故每个坏集事件概率小于 $1/4$。并集界给出四个合格列组，整列定号得到 $W\otimes J_4$，由引理\ref{lem:walsh}取 $h=4,L=R=1$。
+
+其余有限区间由附带的 GH64 点集文件覆盖。每条常规记录的参数为
+\[
+(q,D,n,k,m,x_1,\ldots,x_4,y_1,\ldots,y_4),
+\]
+其中 $D$ 为扩域关系编码。使用
+\[
+J=\begin{pmatrix}0&1\\n&0\end{pmatrix},\qquad
+K=\begin{pmatrix}k&m-k^2\\1&-k\end{pmatrix},
+\]
+行取 $(1,x_i)$ 及 $(1,x_i)J$，列取 $(1,y_i)^\top$ 及 $K(1,y_i)^\top$。核验器验证两侧各八个互异方向、交叉行符号恒定且成对行同号、$n,m$ 非平方；$q\equiv1\pmod4$ 时首半四点混合，另一半是其射影像，亦混合。由于 $J^2=nI,K^2=mI$，外层两份拷贝的比例符号相反；内层用引理\ref{lem:four}，统一行列式。按交叉行符号调整代表不改变外层成对符号条件。故使用引理\ref{lem:walsh}的 $h=1,L=R=2$。
+覆盖 $q\equiv3\pmod4$ 的 $307\le q<98500$ 及 $q\equiv1\pmod4$ 的 $307\le q<1100000$，共47709个域。另6个域 $271,277,281,283,289,293$ 的数据由附带 small.py 精确验证；其中281与293直接核验外层方向置换比例符号均为四正四负，内层四点分别混合或调整后配对符号全负，均适用引理\ref{lem:four}。两侧外层可逆性由所列矩阵行列式直接核对。程序独立枚举有限区间的所有奇素数幂且拒绝重复及缺失，结合解析区间完成证明。
+\end{proof}
+
+\begin{corollary}
+当定理\ref{thm:16_32_64}中的 $q=p^e$ 时，存在相应的 $\BH(hq,p)$。特别地，对素数 $p$ 分别满足 $p\ge23,71,271$，存在 $\BH(16p,p),\BH(32p,p),\BH(64p,p)$。
+\end{corollary}
+\begin{proof}由引理\ref{lem:char}得到。\end{proof}
+
+\subsection{文献覆盖及证书范围}
+de Launey 与 Dawson \cite{DD92} 的猜想2.1提出所有正整数 $t$ 的 $\GH(4tq;\operatorname{EA}(q))$ 存在性问题，其实际构造与定理仅涉及特定低指标及渐近范围。文献\cite{DD,JK} 的经典渐近存在性以及文献\cite{K} 的 Paley 嵌入充分条件 $q>(h-1)(2^{h-1}+1)$，已经覆盖上述三个定理的充分大域阶，但不能给出23、71、271这三个门槛。特别地，文献\cite{K} 的定理1.1给出最小的16阶 Paley 子矩阵域阶127；其结果不能覆盖 $q=23$ 的指标16构造。文献\cite{SZO} 的相互无偏基构造也给出远大的充分门槛。文献\cite{K8} 已建立指标8的逐位 Weil 方法；本文不将该方法本身或其指标8存在性作为新成果，贡献是分组条件的严密推导、较小的统一门槛及所需有限证书。截至2026年12月24日，尚未检得直接建立上述三个完整门槛的公开文献。因此仅将门槛改进作为原创性候选，不把已知大域范围、个别已有构造或较小相位的张量积推论计作新参数。三个门槛均是充分条件，不是一般广义 Hadamard 矩阵的最小域阶。
+
+\begin{center}\small
+\begin{tabular}{rrrr}
+\toprule 指标&有限域记录数&$q\equiv3\pmod4$ 解析门槛&$q\equiv1\pmod4$ 解析门槛\\\midrule
+16&11&31&89\\
+32&1591&2048&25600\\
+64&47715&98500&1100000\\\bottomrule
+\end{tabular}
+\end{center}
+上述记录检验的是构造所需的射影点集及精确有限域条件，完整矩阵的正交性由引理\ref{lem:walsh}严格推出；并非对每个巨大矩阵逐一展开行差。补充文件包括所有原始点集、核验程序以及额外域阶与有理数不等式的独立验证程序。
+

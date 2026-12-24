@@ -1,0 +1,12 @@
+设 $p$ 为素数，$\zeta_p=\exp(2\pi i/p)$。若 $n$ 阶矩阵 $H$ 的元素均为 $p$ 次单位根，且 $HH^*=nI_n$，则称 $H$ 为一个 Butson 矩阵，记为 $\BH(n,p)$。设 $q=p^e$，记 $\operatorname{EA}(q)=(\F_q,+)$。若 $hq$ 阶矩阵 $E$ 的元素来自 $\F_q$，任意两条不同行的对应元素之差中每个域元素恰出现 $h$ 次，则称 $E$ 为指标为 $h$ 的广义 Hadamard 矩阵，记为 $\GH(hq;\operatorname{EA}(q))$。
+
+\begin{lemma}\label{lem:char}
+设 $E$ 为 $hq$ 阶有限域值矩阵。$E$ 为 $\GH(hq;\operatorname{EA}(q))$ 当且仅当，对任意非平凡加法特征 $\psi$，有
+\[
+\psi(E)\psi(E)^*=hqI_{hq}.
+\]
+特别地，若存在 $\GH(hq;\operatorname{EA}(q))$，则存在 $\BH(hq,p)$。
+\end{lemma}
+\begin{proof}
+对两条不同的行，记对应差值为 $z$ 的列数为 $N(z)$。其特征像的内积为 $\sum_{z\in\F_q}N(z)\psi(z)$。若 $N(z)=h$，则由加法特征的正交性，该和为零。反之，若所有非平凡加法特征上的和均为零，由有限阿贝尔群上的 Fourier 反演和 $\sum_z N(z)=hq$ 可得 $N(z)=h$。对角内积显然为 $hq$；且任一加法特征的值均为 $p$ 次单位根。
+\end{proof}

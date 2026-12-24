@@ -1,0 +1,24 @@
+{
+  "source": "BH12p_CN_v5.tex",
+  "source_sha256": "7321ef3782f8a13f271de3f9e9c3cdf426f799c66a066343199641090bc85e28",
+  "certificate": "BH12p_v5_certificates.zip",
+  "certificate_sha256": "7299718c8fa4b079fb5377d994fb2f7ce92fa95428a637aa7454600f1d02b796",
+  "status": "source of upload-ready candidate; not a priority certification",
+  "date": "2026-12-24",
+  "revision": "0.1.2",
+  "recovered_source_hashes": {
+    "BH12p_restrictions.tex": "a790778e0201cc0823cc630422c3c8180ab81cb1cbb6610093f3eba2a2a40f0b",
+    "BH156_SL2.tex": "ba6a34f8804e3d8975585dec90f47229e2da673b3bcb2cdf9878d9bf0b1a8cb5",
+    "BH156_pair.tex": "2e9f5e8dfe8316263cd2b5111d8bb91157088a84063ad98b86e319cf554c946b",
+    "GH32_certificates.zip": "302d5b8718cb579a5050bf4c03a7a2e7261b0530b69f49db47ecc39db2ed64c7",
+    "GH64_q271_certificates.zip": "c18a3b2bde4fb8463e189d844c1f68108b4d1879593fa735d3036a585ff72e5b",
+    "QMOA7_Butson_certificate_v8.zip": "170bdccb31ff145e6e78cc131a36266ca37b40669fce4a91ef4cc5e261f9f915"
+  },
+  "audit": "coverage-round2-2026-12-24.md",
+  "round2_sources": {
+    "BH12q_matrices.zip": "86e1b29154dadc374941133bb0df5f756b2bcafbbd6d1a2ef6d3ddd118f3832b",
+    "BH27_2171.zip": "a9e5b9d1381f46433e9d9c652c69ef7e0176fd8de9cd2203ae10e0e12779edc8",
+    "BH27_kernel_classification.zip": "e1b681e83e71b81dd9fe83cecc4c26e2ad0ae0739974ac7579d30a4b845d8ac4",
+    "BH20q_verify.py": "da407a01bc830eff2a8fd41758e8c5c1603cee29877cf0249c1539e93d076e25"
+  }
+}

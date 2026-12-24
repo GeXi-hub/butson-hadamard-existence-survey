@@ -1,0 +1,5 @@
+id,source,hypotheses,conclusion,scope
+M-001,V5 8,"k=2^m, d=2^j, 1≤j<m",k/d ≤ (q+1)/2^(d−1)+((d−4)/2+2^(2−d))√q; q=Ω(k²/(log2 k)^4),model_only
+M-002,V5 8,k=16,minimum odd prime power 23,model_only
+M-003,V5 8,k=32,minimum odd prime power 71,model_only
+M-004,V5 8,k=64,107≤minimum odd prime power≤271,model_only_interval

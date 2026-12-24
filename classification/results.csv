@@ -1,0 +1,9 @@
+id,statement,scope,coverage,source
+BHC-001,bilinear pairing rank t of both kernels splits t Fourier factors; remaining balanced blocks,"BH(p^n,p)",kernel/code and Diţă theory known; exact decomposition candidate,BH27/README.md §1
+BHC-002,"BH(9,3) exactly 3 classes",ordinary monomial equivalence,direct_covered Aalto catalogue,BH27/README.md §2
+BHC-003,"BH(27,3) both kernels nontrivial exactly 2171 classes = 33+2138",restricted subclass,no_direct_match_bounded; cocyclic 16 is different,BH27/README.md §§3–4
+BHC-004,fixed one nontrivial kernel side and other trivial: 1923463 classes,restricted subclass,no_direct_match_bounded,OneSide/README.md §§1–4
+BHC-005,at least one kernel nontrivial exactly 3849097 classes,restricted subclass; derived from BHC-003–004,no_direct_match_bounded,OneSide/README.md §4
+BHC-006,"one-negative-sign family BH(p^3,p): kernel orders p,p; Burnside exact count (formula in source)","odd prime p; p=3,5,7: 3,124300,37251906368255551301",known existence; exact count candidate,BH27/README.md §6
+BHC-007,"both kernels trivial: 2 B_p inequivalent matrices, B_p formula in source",odd prime p; p=3 gives 4; p=5 gives 30; p=7 gives 952,known existence; switching method known; specific count candidate,OneSide/README.md §§5–6
+BHC-008,"all BH(27,3) at least 3849101 inequivalent classes","lower bound, not complete classification",no_direct_match_bounded; best previously known lower bound not established,OneSide/README.md §6

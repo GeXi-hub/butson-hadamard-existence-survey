@@ -1,0 +1,25 @@
+source,scope,locator,audit_note
+Dawson 1985,GH index 4,https://doi.org/10.1016/0378-3758(85)90030-8,GH(4s;EA(s)) for odd prime powers s; s=81 followed by quotient yields GH(324;EA(27))
+de Launey–Dawson 1992,"GH indices 4,8; conjecture for 4t",V5 citation,check full theorem
+de Launey–Dawson 1994,GH asymptotic existence,https://doi.org/10.1016/0097-3165(94)90043-4,not novel qualitative asymptotic
+Jungnickel–Kharaghani 2004,GH classical survey,V5 citation,extract Theorem 4.3
+Seberry 1980,GH q(q−1) construction,https://doi.org/10.1016/0378-3758(80)90021-X,inspect conditions
+Lampio 2015,GH existence and nonexistence through order 100; BH classification,https://research.aalto.fi/en/publications/classification-of-difference-matrices-and-complex-hadamard-matric/,bibliographic abstract located
+Lampio–Östergård–Szöllősi 2020,BH orderly generation,V5 citation,extract verified positive parameters
+Nuñez Ponasso 2024,"BH(12p,p) for prime p>197 per V5",https://arxiv.org/abs/2404.09040,check original theorem 4.5.9
+Kolpakov 2026 index 8,finite-field GH/BH index 8 per V5,https://hexagonmath.org/2612.01002v1,"preprint, audit exact group scope"
+Kolpakov 2026 Paley,Paley 12 and 16 sectors per V5,https://hexagonmath.org/2612.01003v1,"preprint, not nonexistence for all GH"
+Szöllősi 2014,BH asymptotic existence,V5 citation,inspect original
+Butson Towers,research code,https://github.com/sashakolpakov/butson_towers,inspect code and preprints
+CHM catalogue,complex Hadamard reference,https://matrix-toolbox.github.io/chm/,not GH existence atlas
+Aalto BH repository,BH collection,https://wiki.aalto.fi/spaces/Butson/overview,import only validated positive parameters
+de Launey 1992 invariant GH,GH(q;EA(q)) odd q; developed matrices,https://doi.org/10.1016/0012-365X(92)90624-O,abstract located; invariance restrictions
+Kharaghani et al. 2023,Bush-type BH from GH,https://hrcak.srce.hr/file/450588,full text locator; extract existence statements
+acprk GitHub,Group-invariant obstruction Theorem S′,https://github.com/acprk/butson-hadamard-prime-once,abelian cases BHR-002 implied; not general BH
+Sargent–Lee–Rushall 2024,Scarpis CHM order q(q+1),https://combinatorialpress.com/jcmcc-articles/volume-119/on-generalizing-the-method-of-scarpis-to-complex-hadamard-matrices/,not prime-phase GH
+Cárdenes Wuttig–Tindall 2026,Paley q(q+1) MUB,https://arxiv.org/abs/2609.40311,not prime-phase GH
+Lampio–Östergård–Szöllősi Aalto catalogue,"BH(9,3) exact classification",https://wiki.aalto.fi/spaces/Butson/pages/120482304/Matrices%2Bup%2Bto%2Bmonomial%2Bequivalence,three classes explicitly known
+Egan–Flannery–Ó Catháin 2015,"cocyclic BH(27,3) classification; BH(324,3) family implication",https://arxiv.org/abs/1502.02717,16 cocyclic classes; different restriction; Cor. 7.2 includes order324
+Dougherty–Rifà–Villanueva 2016,GH code ranks and kernels,https://doi.org/10.1109/TIT.2015.2509061,"kernel background, not same class-count result"
+Baum 2026,"BH(122,6), BH(202,6)",https://doi.org/10.5281/zenodo.23982352,explicit prior existence; cited by Schumer
+Schumer 2026,"BH(106,6), BH(118,6); order134 undecided",https://hexagonmath.org/2612.04056v1,"Theorems 1.1–1.2 explicitly give BH(106,6), BH(118,6); introductory review confirms BH(202,6); 134 listed undecided"

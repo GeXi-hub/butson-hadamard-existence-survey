@@ -1,0 +1,28 @@
+Current package rerun (2026-12-24)
+GH(12; EA(3)): 44 normalized ordered row pairs, covering 66 unordered row pairs
+GH(56; EA(7)): 440 normalized ordered row pairs, covering 1540 unordered row pairs
+GH(132; EA(11)): 1572 normalized ordered row pairs, covering 8646 unordered row pairs
+GH(380; EA(19)): 7580 normalized ordered row pairs, covering 72010 unordered row pairs
+GH(552; EA(23)): 13224 normalized ordered row pairs, covering 152076 unordered row pairs
+GH(756; EA(27)): 21140 normalized ordered row pairs, covering 285390 unordered row pairs
+GH(992; EA(31)): 31712 normalized ordered row pairs, covering 491536 unordered row pairs
+GH(1892; EA(43)): 83204 normalized ordered row pairs, covering 1788886 unordered row pairs
+GH(588; EA(49)): verified 172578 row pairs
+GH(204; EA(17)): verified 20706 row pairs
+GH(228; EA(19)): verified 25878 row pairs
+GH(300; EA(25)): verified 44850 row pairs
+GH(276; EA(23)): verified 37950 row pairs
+GH(348; EA(29)): verified 60378 row pairs
+GH(372; EA(31)): verified 69006 row pairs
+GH(444; EA(37)): verified 98346 row pairs
+GH(492; EA(41)): verified 120786 row pairs
+GH(516; EA(43)): verified 132870 row pairs
+13 exceptional field records (GH16: 11, GH32: 2) and exact threshold inequalities passed.
+All exceptional gap sets and special outer determinants passed.
+1589 fields passed
+271 passed
+277 passed
+283 passed
+289 passed
+281 passed
+293 passed

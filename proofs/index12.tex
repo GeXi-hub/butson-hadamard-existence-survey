@@ -1,0 +1,67 @@
+\begin{theorem}\label{thm:main}
+设
+\[
+\mathcal Q=\{11,17,19,23,25,27,29,31,37,41,43,49\}.
+\]
+若 $q\in\mathcal Q$，则存在 $\GH(12q;\operatorname{EA}(q))$。
+\end{theorem}
+定理的证明分别由各构造模块给出；$q=27$ 的列配对参数、完整矩阵及精确逐行差核验见 verification/index12-q27。
+\begin{corollary}\label{cor:prime}
+若 $p=11$ 或 $p\ge17$ 为素数，则存在 $\BH(12p,p)$。
+\end{corollary}
+\begin{proof}
+当 $p\in\mathcal Q$ 时，由定理\ref{thm:main}及引理\ref{lem:char}即得。当 $p\ge47$ 时，直接使用文献\cite{K}的存在性结果。上述两类素数覆盖所述全部范围。
+\end{proof}
+\begin{corollary}\label{cor:field}
+若 $q=11$，或 $q\ge17$ 为奇素数幂，则存在 $\GH(12q;\operatorname{EA}(q))$。
+\end{corollary}
+\begin{proof}
+小于47且不小于17的奇素数幂均属于 $\mathcal Q$。49也属于 $\mathcal Q$；其余不小于47的奇素数幂由文献\cite{K}覆盖。其中 $q=27$ 的旧证书已恢复，见 verification/index12-q27。
+\end{proof}
+\section{利用列配对的构造}
+记 $\chi$ 为二次特征，$\chi(0)=0$。设 $B$ 为 $h$ 阶实 Hadamard 矩阵，将列分为有序对 $(j,k)$。选取 $a_i\in\F_q$，对每个列对和 $\sigma=\pm1$ 选取 $(v_\sigma,w_\sigma,e_\sigma,f_\sigma)$，其中 $v_\sigma\ne w_\sigma$，$e_\sigma,f_\sigma\in\{1,-1\}$。每个列对有独立的四元组。要求
+\begin{align}
+e_\sigma\chi(a_i+v_\sigma)&=f_\sigma\chi(a_i+w_\sigma)=B_{ij}\quad(B_{ij}B_{ik}=\sigma),\label{eq:sign}\\
+e_+f_+\chi(w_+-v_+)&+e_-f_-\chi(w_--v_-)=0.\label{eq:cancel}
+\end{align}
+\begin{theorem} 若上述条件成立，则存在 $\GH(hq;(\F_q,+))$。\end{theorem}
+\begin{proof} 按 $\sigma=B_{ij}B_{ik}$ 选取参数，简记 $v,w,d=w-v$。定义两个指数块
+\begin{align*}
+E_{(i,x),(j,y)}&=\tfrac12[-y^2/d-(x+y)^2/(a_i+v)],\\
+E_{(i,x),(k,y)}&=\tfrac12[dy^2-(x+dy)^2/(a_i+w)].
+\end{align*}
+任取非平凡加法特征 $\psi$，令 $\gamma=q^{-1/2}\sum_z\psi(z^2/2)$。由变量替换 $(z,w)\mapsto(z-w,z+w)$ 和加法特征的正交性，
+\[
+q|\gamma|^2=\sum_{z,w}\psi((z^2-w^2)/2)
+=\sum_{u,v}\psi(uv/2)=q.
+\]
+由于 $z^2=b$ 的解数为 $1+\chi(b)$，对任意 $t\ne0$ 有 $\sum_z\psi(tz^2/2)=\chi(t)\sum_z\psi(z^2/2)$。再配方得到
+\[q^{-1/2}\sum_z\psi(tz^2/2+uz)=\gamma\chi(t)\psi(-u^2/(2t)),\quad t\ne0.\]
+定义酉矩阵 $U_a(x,z)=q^{-1/2}\psi(az^2/2+xz)$ 及 $C(t,r,s)(z,y)=q^{-1/2}\psi(tz^2/2+rzy+sy^2/2)$（$r\ne0$）。置 $P_\sigma=C(v_\sigma,1,-1/d_\sigma)$，$Q_\sigma=C(w_\sigma,d_\sigma,d_\sigma)$。直接配方得 $P_\sigma^*Q_\sigma=\gamma\chi(d_\sigma)F$，其中 $F(x,y)=q^{-1/2}\psi(xy)$。这里，$d_\sigma=w_\sigma-v_\sigma$。各块 $P_\sigma,Q_\sigma$ 均为酉矩阵；由式\eqref{eq:cancel}，两个块列的交叉 Gram 矩阵为零，因而矩阵
+\[D_{jk}=2^{-1/2}\begin{pmatrix}e_+P_+&f_+Q_+\\e_-P_-&f_-Q_-\end{pmatrix}\]
+为酉矩阵。将 $B$ 的每对列替换为和与差并除以 $\sqrt{2h}$，得实正交矩阵 $R$。每对新列在任一行恰有一个非零项，其值为 $\sqrt{2/h}B_{ij}$，所在分支由 $\sigma$ 确定。酉矩阵乘积
+\[\operatorname{diag}_i(U_{a_i})(R\otimes I_q)\operatorname{diag}_{(j,k)}(D_{jk})\]
+经 Gauss 和公式及式\eqref{eq:sign}消去符号，恰等于 $\gamma(hq)^{-1/2}\psi(E)$。故对所有非平凡 $\psi$ 均有正交性，Fourier 反演完成证明。
+\end{proof}
+取 $h=12$。附录A列出了 $q=23,29,31,37,41,43,49$ 的七组参数，均满足式\eqref{eq:sign}和式\eqref{eq:cancel}，故得到相应的 $\GH(12q;\operatorname{EA}(q))$。对于 $q=49$，在 $\F_7[\theta]/(\theta^2-3)$ 中运算（3为 $\F_7$ 的非平方元），用整数 $u+7v$ 表示 $u+v\theta$，其中 $0\le u,v<7$。
+\section{利用四阶称重矩阵的构造}
+\begin{theorem} 对 $q\in\{17,19,25\}$，存在 $\GH(12q;\operatorname{EA}(q))$。\end{theorem}
+\begin{proof} 以下运算在 $\F_q$ 上进行，其中 $\psi$ 为任意非平凡加法特征。对 $q=25$，取 $\F_{25}=\F_5[\theta]/(\theta^2-2)$，整数 $u+5v$ 代表 $u+v\theta$（$0\le u,v<5$）。对有序对 $P=(a_0,a_1)$，令 $d=a_1-a_0$，$h_0(x)=x,h_1(x)=dx,f_0(x)=-x^2/d,f_1(x)=dx^2$，定义
+\[V_{P,r}(z,x)=q^{-1/2}\psi((a_rz^2+2h_r(x)z+f_r(x))/2).\]
+由于 $h_r$ 为域上的置换，$V_{P,r}$ 的列由 Fourier 列乘相位得到，故为酉矩阵。由 Gauss 和公式，$V_{P,0}^*V_{P,1}=\gamma\chi(d)F$。对 $Q=(b_0,b_1)$ 且 $a_r\ne b_s$，有
+\[V_{P,r}^*V_{Q,s}(x,y)=q^{-1/2}\gamma\chi(b_s-a_r)\psi(\Phi),\]
+其中 $\Phi=\tfrac12[f_{Q,s}(y)-f_{P,r}(x)-(h_{Q,s}(y)-h_{P,r}(x))^2/(b_s-a_r)]$。
+取下列参数（每行四个有序对）：
+\begin{center}\begin{tabular}{ccrrrr}\toprule$q$&序列&0&1&2&3\\\midrule17&A&(0,13)&(6,7)&(9,4)&(8,5)\\17&B&(10,3)&(1,12)&(16,14)&(11,2)\\19&A&(0,10)&(1,2)&(18,3)&(6,11)\\19&B&(7,16)&(1,9)&(8,4)&(6,14)\\25&A&(4,0)&(16,15)&(9,19)&(8,24)\\25&B&(22,2)&(5,18)&(11,9)&(21,20)\\\bottomrule\end{tabular}\end{center}
+取 $\epsilon_{17}=(-1,-1,-1,-1)$，$\epsilon_{19}=(-1,1,-1,-1)$，$\epsilon_{25}=(-1,-1,-1,-1)$，以及
+\[T_{17}=\begin{pmatrix}0&1&1&-1\\1&0&-1&-1\\1&1&0&1\\1&-1&1&0\end{pmatrix},\quad T_{19}=\begin{pmatrix}0&1&-1&1\\1&0&1&1\\-1&-1&0&1\\1&-1&-1&0\end{pmatrix},\]
+\[T_{25}=\begin{pmatrix}0&1&1&-1\\1&0&-1&-1\\1&1&0&1\\-1&1&-1&0\end{pmatrix}.\]
+直接核对 $TT^\top=3I$，且对 $I\ne J$ 有 $\chi(b_{Js}-a_{Ir})=T_{IJ}\epsilon_I^r\epsilon_J^s$。令 $\rho_I(P)=\epsilon_I\chi(P_{I1}-P_{I0})$。对 $q=17$，$\rho(A)=(-1,-1,1,1)$，$\rho(B)=(1,1,-1,-1)$；对 $q=19$ 两向量互换；对 $q=25$，$\rho(A)=(-1,-1,1,1)$、$\rho(B)=(1,-1,1,-1)$。
+外部行指标为 $(t,i,r,x)$，列指标为 $(u,j,s,y)$，其中 $t,u\in\mathbb Z_3$，$i,j,r,s\in\{0,1\}$。定义 $L_t(t)=i,L_t(t+1)=2+i$，$R_u(u)=j,R_u(u+1)=3-j$。当 $t\ne u$ 时，两定义域恰有一个公共点，该点两标签分别属于 $\{0,1\}$ 与 $\{2,3\}$；当 $t=u$ 时，两公共点中，$i\ne j$ 恰使第一个公共点的标签不同，而 $i=j$ 恰使第二个公共点的标签不同。因此恰有一个公共点 $k$ 满足 $L_t(k)\ne R_u(k)$。取 $I=L_t(k),J=R_u(k)$，所求指数为 $\Phi(A_I,r,x;B_J,s,y)$。
+为证明正交性，构造内部指标 $(k,I,z)$ 上的两个方阵 $U,W$，其非零块分别为 $2^{-1/2}\epsilon_I^rV_{A_I,r}$（$I=L_t(k)$）和 $2^{-1/2}\epsilon_J^sV_{B_J,s}$（$J=R_u(k)$）。两个方阵的阶数均为 $12q$。对 $U$，每个内部位置 $(k,I)$ 只属于一个 $(t,i)$；对 $W$ 也同理。故不同 $(t,i)$（或 $(u,j)$）的支撑不交；同一外部指标组的两列块各有两个酉块，归一化后自身 Gram 矩阵为 $I_q$，同一 $(t,i)$ 的交叉 Gram 块由 $\rho_i(A)+\rho_{2+i}(A)=0$ 消去。对 $W$ 使用 $\rho_j(B)+\rho_{3-j}(B)=0$。故两矩阵均酉。乘积 $U^*(I_3\otimes T/\sqrt3\otimes I_q)W$ 亦酉。由唯一公共点及上述二次特征等式，每块恰有一项贡献，等于 $\gamma(12q)^{-1/2}\psi(\Phi)$，对每个非平凡 $\psi$ 都成立，故由引理\ref{lem:char}可得结论。
+\end{proof}
+
+% 2026-12-24 recovery: q=27 uses the same column-pair theorem with F_3[X]/(X^3-X+1).
+
+% v0.1.3 coverage correction: Dawson (1985) already implies the full GH existence at q=27 via the additive group quotient, not merely the BH consequence. Our explicit certificate is retained.
+\noindent\textbf{查新说明.} Dawson (1985) 证明了 $\GH(4s;\operatorname{EA}(s))$ 的存在性，其中 $s$ 为奇素数幂。令 $s=81$，取满的 $\mathbb F_3$-线性映射 $\operatorname{EA}(81)\to\operatorname{EA}(27)$；每个像有3个原像，每个差值原出现4次，故像矩阵每个差值出现12次，即已蕴含 $\GH(324;\operatorname{EA}(27))$。本文保留独立构造及证书，不将这一存在性参数作为独立首创。doi:10.1016/0378-3758(85)90030-8。

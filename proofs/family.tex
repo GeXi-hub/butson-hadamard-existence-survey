@@ -1,0 +1,68 @@
+\begin{theorem}\label{thm:family}
+设 $q=p^e$ 为奇素数幂且 $q\equiv3\pmod4$。则存在
+\[
+\boxed{\GH(q(q+1);\operatorname{EA}(q)).}
+\]
+\end{theorem}
+\begin{corollary}\label{cor:family}
+设 $q=p^e\equiv3\pmod4$，则存在 $\BH(q(q+1),p)$。特别地，对任意素数 $p\equiv3\pmod4$，存在 $\BH(p(p+1),p)$。
+\end{corollary}
+\begin{proof}
+由定理\ref{thm:family}和引理\ref{lem:char}直接得到。
+\end{proof}
+\section{定理\ref{thm:family}的证明}
+令 $V=\F_q\cup\{\infty\}$。对任意不同的 $i,j\in V$，定义对称边标号
+\[
+c_{ij}=\begin{cases}(i+j)/2,&i,j\in\F_q,\\
+i,&i\in\F_q,\ j=\infty,\\
+j,&i=\infty,\ j\in\F_q.
+\end{cases}
+\]
+固定 $i\in\F_q$，随着 $j$ 遍历 $\F_q\setminus\{i\}$，$(i+j)/2$ 恰好遍历 $\F_q\setminus\{i\}$，而 $c_{i\infty}=i$；当 $i=\infty$ 时，$c_{\infty j}=j$。因此对每个 $i\in V$，映射 $j\mapsto c_{ij}$ 是从 $V\setminus\{i\}$ 到 $\F_q$ 的双射。特别地，每个标号的边构成一因子，且对于互异的 $i,k,j$，有 $c_{ij}\ne c_{kj}$。
+
+以 $V\times\F_q$ 为矩阵的行指标与列指标。构造 $q(q+1)$ 阶矩阵 $E$，其元素为
+\begin{equation}\label{eq:family}
+E_{(i,x),(j,y)}=
+\begin{cases}
+(x-y)^2,&i=j,\\
+c_{ij}(x-y)-c_{ij}^{2}/4,&i\ne j.
+\end{cases}
+\end{equation}
+所有运算均在 $\F_q$ 中进行。下面证明任意两条不同行的对应元素之差中，任一 $z\in\F_q$ 恰出现 $q+1$ 次。
+
+\noindent\textbf{情形1.} 两条行的指标为 $(i,x),(i,x')$，其中 $x\ne x'$。
+
+在第 $i$ 个块列中，行差为
+\[
+(x-y)^2-(x'-y)^2=(x-x')(x+x'-2y).
+\]
+因 $q$ 为奇数且 $x-x'\ne0$，该表达式关于 $y$ 为双射，故每个 $z$ 恰出现一次。在第 $j$ 个块列（$j\ne i$）中，行差为 $c_{ij}(x-x')$，与 $y$ 无关。由于 $j\mapsto c_{ij}$ 为双射且 $x-x'\ne0$，这 $q$ 个块列的常数差取遍 $\F_q$，每个常数重复 $q$ 次。故总重数为 $q+1$。
+
+\noindent\textbf{情形2.} 两条行的指标为 $(i,x),(k,x')$，其中 $i\ne k$。
+
+对 $j\notin\{i,k\}$，由式\eqref{eq:family}可得行差
+\[
+(c_{kj}-c_{ij})y+c_{ij}x-c_{kj}x'
+       +(c_{kj}^{2}-c_{ij}^{2})/4.
+\]
+由边标号的双射性质，$c_{kj}\ne c_{ij}$，故每个这样的块列对每个 $z$ 贡献一次。共有 $q-1$ 个这样的块列。
+
+记 $c=c_{ik}=c_{ki}$，$b=c(x-x')$。第 $i$ 个块列的行差为
+\begin{align*}
+(x-y)^2-c(x'-y)+c^2/4
+&=(x-y-c/2)^2+b,
+\end{align*}
+第 $k$ 个块列的行差为
+\begin{align*}
+c(x-y)-c^2/4-(x'-y)^2
+&=b-(x'-y-c/2)^2.
+\end{align*}
+当 $y$ 遍历 $\F_q$ 时，两个平方项的自变量均取遍 $\F_q$。记 $\chi$ 为 $\F_q$ 上的二次特征，且令 $\chi(0)=0$。对于任意 $z\in\F_q$，这两个块列中行差等于 $z$ 的总次数为
+\[
+[1+\chi(z-b)]+[1+\chi(-(z-b))]=2.
+\]
+最后一个等式来自 $q\equiv3\pmod4$，故 $\chi(-1)=-1$；当 $z=b$ 时，两项也各为1。因此每个 $z$ 在全部块列中的重数等于 $(q-1)+2=q+1$。
+
+两种情形涵盖所有不同行，故 $E$ 满足 $\GH(q(q+1);\operatorname{EA}(q))$ 的定义，定理\ref{thm:family}得证。\hfill$\square$
+
+取 $q=11$，由定理\ref{thm:family}得到 $\GH(132;\operatorname{EA}(11))$，这是定理\ref{thm:main}的第一个参数。

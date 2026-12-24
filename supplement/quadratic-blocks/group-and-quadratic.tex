@@ -1,0 +1,124 @@
+% Proof excerpts from previous project source; not a standalone manuscript.
+\sect{1\quad 群开发的归一化核心}
+记 $n=12p$，$\zeta_d=\exp(2\pi\mathrm i/d)$。$\BH(n,p)$ 中的矩阵满足 $HH^*=nI$，其元素为 $p$ 次单位根。将首行、首列调为全 $1$ 后删去它们，余下的矩阵称为核心 $C$，满足
+\[
+ C\mathbf 1=-\mathbf 1,\qquad CC^*=nI-J.
+\]
+若行列可以用某个有限群 $G$ 标号，且 $C_{g,h}=\zeta_p^{f(g^{-1}h)}$，则称该核心为群开发的。此处 $f:G\to\F_p$，$|G|=n-1$，不要求 $G$ 交换。
+
+\noindent\textbf{定理 1}\quad 当 $p=5,7,13$ 时，均不存在具有上述核心的 $\BH(12p,p)$。
+
+\pf 设存在这样的核心。由 $\sum_g\zeta_p^{f(g)}=-1$ 和 $p$ 次分圆多项式，$f$ 取值 $0$ 恰好 $11$ 次，其他每个值恰好 $12$ 次。分别选取满同态 $\pi:G\to\mathbb Z_\ell$，其中
+\[
+ (p,|G|,\ell)=(5,59,59),\ (7,83,83),\ (13,155,5).
+\]
+前两群为素数阶群。最后一群的 Sylow $31$ 子群个数整除 $5$ 且模 $31$ 余 $1$，故该子群正规，可取商群。令
+\[
+ d_s=\sum_{\pi(g)=s}\zeta_p^{f(g)},\qquad
+ \alpha=\sum_{s=0}^{\ell-1}d_s\zeta_\ell^s .
+\]
+非平凡线性特征 $g\mapsto\zeta_\ell^{\pi(g)}$ 的向量是 $C$ 的特征向量，特征值为 $\alpha$。由核心的 Gram 恒等式及正规性，得 $\alpha\bar\alpha=12p$。
+
+在 $K=\mathbb Q(\zeta_p,\zeta_\ell)$ 中，令 $\sigma$ 固定 $\zeta_p$，将 $\zeta_\ell$ 映到 $\zeta_\ell^t$，三种情形的 $t$ 分别取 $5,7,2$。下面证明
+\[
+ \sigma(\alpha)=\zeta_\ell^b\alpha\quad\text{对某个 }b\in\mathbb Z_\ell\text{ 成立}.\tag{1}
+\]
+
+\sect{2\quad 分圆域中的乘子及计数矛盾}
+先证明主理想 $(\alpha)$ 在 $\sigma$ 下不变。只需考虑 $2,3,p$ 上方的素理想。在分圆域中，对不整除导子的素数 $r$，将单位根映成其 $r$ 次幂的自同构属于 $r$ 上方各素理想的分解群。对 $r=p$，分解群在 $\zeta_p$ 上允许任意可逆幂，在 $\zeta_\ell$ 上允许 $p$ 的幂。这也可由 $p$ 在 $\mathbb Q(\zeta_p)$ 中全分歧及在 $\mathbb Q(\zeta_\ell)$ 中不分歧得到。
+
+表中的 $a_r$ 满足 $r^{a_r}\equiv t\pmod\ell$，且在 $r\ne p$ 时满足 $r^{a_r}\equiv1\pmod p$。
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+$p$&$\ell$&$t$&$a_2$&$a_3$&$a_p$\\\midrule
+5&59&5&64&108&1\\
+7&83&7&90&114&1\\
+13&5&2&---&3&3\\\bottomrule
+\end{tabular}
+\end{center}
+故表中有数字的各列对应的素理想均被 $\sigma$ 固定。最后一行有 $2^6\equiv-1\pmod{65}$，复共轭固定每个 $2$ 上方的素理想。由 $\alpha\bar\alpha=156$，每个这样的素理想在 $(\alpha)$ 中的指数均为 $1$，故 $(\alpha)$ 仍在 $\sigma$ 下不变，并且 $\alpha\in2\mathcal O_K$。
+
+因此 $\sigma(\alpha)/\alpha$ 为单位，所有共轭的模均为 $1$。由 Kronecker 定理，它为单位根，即 $\pm\zeta_p^c\zeta_\ell^b$。模 $1-\zeta_\ell$ 上方的素理想，$\alpha$ 和 $\sigma(\alpha)$ 都化成 $-1$。阶与 $\ell$ 互素的单位根在约化时保持阶，故 $\pm\zeta_p^c=1$，式 (1) 得证。
+
+比较式 (1) 的系数。由于 $\zeta_\ell$ 在 $\mathbb Q(\zeta_p)$ 上的最小多项式为 $1+X+\cdots+X^{\ell-1}$，且两边系数之和相同，故 $d_s=d_{ts-b}$。对 $p=5,7$，乘子 $t$ 模 $\ell$ 的阶分别为 $29,41$。非固定点轨道的长度大于 $12$，而每个 $d_s$ 仅含一个单位根，矛盾。
+
+对 $p=13$，仿射置换有一个固定点及一个长度为四的轨道。后四个纤维的和相同，大小均为 $31$，故各值出现次数逐项相同。记共同次数为 $m_a$，固定纤维中为 $l_a$。于是 $\alpha$ 为一个五次单位根乘以 $\sum_a(l_a-m_a)\zeta_{13}^a$。后一个和能被 $2$ 整除，故各系数模 $2$ 相同，又其和为零，故均为偶数。由 $l_a+4m_a\le12$，对 $a\ne0$，若 $m_a=3$ 则 $l_a=0$，与 $l_a-m_a$ 为偶数矛盾，故 $m_a$ 至多为 $2$，而 $m_0\le2$。这与 $\sum_a m_a=31$ 矛盾。\ed
+
+\sect{3\quad 整个矩阵的群开发形式}
+\noindent\textbf{定理 2}\quad 设 $H_{g,h}=\zeta_p^{f(g^{-1}h)}$，其中 $|G|=12p$。在以下情形，$H$ 不属于 $\BH(12p,p)$：
+\begin{enumerate}
+\item $p=5,7$，$G$ 为任意群，
+\item $p=13$，$G$ 存在阶为 $13$ 的商群，特别包括所有 $156$ 阶交换群。
+\end{enumerate}
+\pf 整个矩阵的群开发形式给出公共行和 $z=\sum_{g\in G}\zeta_p^{f(g)}$，满足 $z\bar z=12p$。当 $p=5,7$ 时，分别有 $3^2\equiv-1\pmod5$、$3^3\equiv-1\pmod7$。因此在 $\mathbb Z[\zeta_p]$ 中复共轭固定每个 $3$ 上方的素理想，其在 $(z\bar z)$ 中的指数必为偶数。可是 $3$ 不分歧，且 $3$ 在 $12p$ 中恰好出现一次，矛盾。
+
+再设 $p=13$，取满射 $\pi:G\to\F_{13}$ 到加法群。对每个 $b\in\F_{13}$，由相应线性特征，
+\[
+ z_b=\sum_{g\in G}\zeta_{13}^{f(g)+b\pi(g)},\qquad z_b\bar z_b=156.
+\]
+因 $2^6\equiv-1\pmod{13}$，同上可知 $z_b\in2\mathbb Z[\zeta_{13}]$。于是各个 $f(g)+b\pi(g)$ 值出现的次数模 $2$ 相同，且总数为偶数，故每一项均为偶数。
+
+令 $N(x,y)=\#\{g:\pi(g)=x,\ f(g)=y\}$。由上式，$\F_{13}^2$ 中每条非垂直直线上 $N$ 的和均为偶数，每条垂直直线上的和为 $12$。将过点 $P$ 的全部 $14$ 条直线的和相加，得到 $156+13N(P)$，故每个 $N(P)$ 都是偶数。因此
+\[
+ \sum_{x,y} N(x,y)(N(x,y)-1)\ge\sum_{x,y}N(x,y)=156.
+\]
+左边计数同一纤维内取值相同且不同的有序元素对 $(g,h)$。每对唯一表示成 $h=ag$，其中 $a\in\ker\pi\setminus\{1\}$。由 $H$ 的行正交性，对每个这样的 $a$，$f(ag)-f(g)$ 的每种取值恰出现 $12$ 次。故上式左边等于 $11\cdot12=132$，矛盾。\ed
+
+\noindent\textbf{附注}\quad 上述纤维计数同样适用于 $|G|=mp$，其中 $p$ 为奇素数，$m$ 为小于 $p+1$ 的正偶数，且某个 $2$ 的幂模 $p$ 为 $-1$。若存在阶为 $p$ 的商群，取各线性特征所得特征值 $z_b$，有 $z_b\bar z_b=mp$。因为复共轭固定每个 $2$ 上方的素理想，且 $2$ 不分歧，若 $v_2(m)$ 为奇数即矛盾；若为偶数，则 $v_2(m)\ge2$，从而 $z_b$ 属于 $2\mathbb Z[\zeta_p]$。各非垂直直线的计数均为偶数，垂直直线的计数为偶数 $m$。将过点 $P$ 的 $p+1$ 条直线计数相加得 $mp+pN(P)$，因此 $N(P)$ 为偶数。于是 $mp\le\sum_{x,y}N(x,y)(N(x,y)-1)=m(m-1)$，与 $m<p+1$ 矛盾。
+
+\sect{4\quad 阶数 $p(p-1)$ 的二次分块限制}
+令 $p$ 为奇素数，$h=p-1$。考虑 $h\times h$ 个 $p$ 阶块组成的指数阵
+\[
+ E_{ij}(x,y)=A_{ij}x^2+2B_{ij}xy+C_{ij}y^2+u_{ij}x+v_{ij}y+w_{ij},
+ \qquad x,y\in\F_p.
+\]
+以下 $\chi$ 表示二次特征。允许通过行、列调相分别给 $A$ 的每行、$C$ 的每列加常数。
+
+\noindent\textbf{定理 3}\quad 若 $H=(\zeta_p^{E_{ij}(x,y)})\in\BH(hp,p)$，则所有 $B_{ij}\ne0$，且 $(\chi(B_{ij}))$ 为实 Hadamard 矩阵。可将 $A$ 的每行、$C$ 的每列分别归一为 $\F_p^\times$ 的排列。在此归一下，矩阵
+\[
+ D_{ij}=A_{ij}-B_{ij}^2/C_{ij},\qquad F_{ij}=C_{ij}-B_{ij}^2/A_{ij}
+\]
+分别逐行、逐列为 $\F_p^\times$ 的排列，并且
+\[
+ \chi(A_{ij}C_{ij}-B_{ij}^2)=-\chi(-1). \tag{2}
+\]
+\pf 任意行差的每种取值恰出现 $h<p$ 次。若 $B_{ij}=0$，在第 $i$ 个块行取两条不同行，第 $j$ 个块内差为常数，矛盾。若某列 $C_{ij}=C_{kj}$，因 $B_{ij}\ne0$，可选 $x,x'$ 消去行差中的一次项，同样矛盾。转置可得 $A$ 每行无重复。故可将各自唯一缺少的值平移为零。
+
+固定 $i\ne k$，记 $c_j=C_{ij}-C_{kj}$。将两行内积按 $y$ 配方，除去公共的非零 Gauss 和，得到
+\[
+ \sum_j\chi(c_j)\zeta_p^{Q_j(x,x')}=0,\qquad
+ Q_j=E_{ij}(x,0)-E_{kj}(x',0)
+ -\frac{(2B_{ij}x-2B_{kj}x'+v_{ij}-v_{kj})^2}{4c_j}.
+\]
+对每个 $(x,x')$，按指数取值合并后的整数系数必全部相同。其总和绝对值至多为 $p-1$，故全部为零，正负两组各有 $(p-1)/2$ 项。固定一个正项，若它与每个负项的多项式均不同，则这些差的乘积为非零多项式，总次数至多为 $p-1$，却在整个 $\F_p^2$ 上为零，矛盾。因此有一对相同的多项式可消去，依次消去即得完整配对。
+
+每对的 $xx'$ 系数 $2B_{ij}B_{kj}/c_j$ 相等，且两分母二次特征相反。因此 $\sum_j\chi(B_{ij})\chi(B_{kj})=0$，得到实 Hadamard 条件。
+
+\sect{5\quad 配对条件的进一步推论}
+继续定理 3 的证明。每对多项式的 $x^2$ 系数也相等，故对每个 $z\in\F_p$，
+\[
+ \sum_{j:\,A_{ij}-B_{ij}^2/(C_{ij}-C_{kj})=z}
+ \chi(C_{ij}-C_{kj})=0.\tag{3}
+\]
+固定 $i,j$，当 $k$ 遍历除 $i$ 外的块行时，$c_j$ 恰好取遍 $\F_p^\times\setminus\{C_{ij}\}$，故 $A_{ij}-B_{ij}^2/c_j$ 取遍 $\F_p\setminus\{A_{ij},D_{ij}\}$，且每值恰一次。若该值为 $z$，则 $\chi(c_j)=\chi(A_{ij}-z)$。
+
+对式 (3) 求和，遍历 $k\ne i$，并利用 $A$ 第 $i$ 行取遍所有非零域元素，得
+\[
+ \sum_{j:D_{ij}=z}\chi(A_{ij}-z)
+ =\sum_j\chi(A_{ij}-z)=-\chi(-z).
+\]
+当 $z\ne0$ 时右端非零，因而 $D$ 第 $i$ 行包含全部 $p-1$ 个非零值。每值只能出现一次，于是
+\[
+ \chi(C_{ij})=\chi(A_{ij}-D_{ij})=-\chi(-D_{ij}).
+\]
+两边同乘 $\chi(D_{ij})$ 即得式 (2)。对转置阵应用相同推理可得 $F$ 的列排列条件。\ed
+
+\noindent\textbf{推论 4}\quad 对任何奇素数 $p$，均不能在 $p(p-1)$ 阶构造中令全部块的指数为
+\[
+ E_{ij}(x,y)=a_{ij}(x-y)^2+b_{ij}(x-y)+c_{ij}.
+\]
+\pf 此时 $A_{ij}=a_{ij}=-B_{ij}$。在任何归一化之前，$A$ 每行均由 $p-1$ 个互异非零值组成，故 $\chi(B)$ 每行和均为零。它有非零核向量 $\mathbf 1$，与实 Hadamard 矩阵可逆矛盾。\ed
+
+\sect{6\quad 适用范围}
+对 $p=13$，式 (2) 要求所有归一化块的二次型行列式 $A_{ij}C_{ij}-B_{ij}^2$ 为非平方元。这里检验的是有限域二次型的行列式。条件不涵盖任意高次函数或任意非循环的非多项式分块。对于 $p=5,7$ 的 $12p$ 阶目标，仅应用前两条定理。本文没有对一般矩阵作不存在性断言，也没有主张上述限制的文献优先权。
