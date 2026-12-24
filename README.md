@@ -8,6 +8,19 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## Live research increment — 24 December 2026
+
+Five reviewed result groups (BH-011–015) are recorded separately from the frozen V0.1.3 archive:
+
+- Uniform index-20 sufficient threshold: GH(20q;EA(q)) for every odd prime power q≥31, with BH(20q,p) by the additive character, improving BH-010.
+- BH(58,10) exists by a symmetric difference-family construction.
+- For primes p>q≥5 and 1≤s<p, BH(p+sq,pq) does not exist when p>(s²+1)(q−1)/2−2s; in particular BH(p+q,pq) does not exist for distinct primes p,q≥5.
+- Projected determinant obstruction and the finite q=5 screen: 3,821 exclusions among 3,876 pairs, including classical overlaps; 55 pass necessary tests only. These are not novelty counts.
+
+[Result statements and proof summary](RESEARCH_UPDATE_2026-12-24.md) · [Result index](DEC24_RESULTS.csv) · [Finite screening statuses](DEC24_FINITE_SCREEN.csv) · [Living literature atlas](https://gexi-hub.github.io/hadamard-existence-atlas/).
+
+V6 clarifies q=27 at index 12 as a known deduction rather than an independent existence contribution. The other V6 theorem groups were already indexed; the original archive and DOI remain unchanged. No full manuscript, TeX, concrete matrix or certificate package is replaced in this update.
+
 ## Results at a glance
 
 Notation: $BH(N,p)$ has entries among the $p$th roots of unity and $HH^*=NI_N$. $GH(N;EA(q))$ has balanced pairwise row differences over the additive group of $\mathbb F_q$. Throughout the following results $q=p^e$ is an **odd prime power**.
@@ -15,7 +28,7 @@ Notation: $BH(N,p)$ has entries among the $p$th roots of unity and $HH^*=NI_N$. 
 | ID | Statement | Scope |
 |---|---|---|
 | BH-001 | $q\equiv3\pmod4\Rightarrow GH(q(q+1);EA(q)), BH(q(q+1),p)$ | General family; candidate, historical exceptions covered |
-| BH-002 | $GH(12q;EA(q))$ and $BH(12q,p)$ for $q=11,17,19,23,25,27,29,31,37,41,43,49$ | Explicit finite constructions |
+| BH-002 | $GH(12q;EA(q))$ and $BH(12q,p)$ for $q=11,17,19,23,25,29,31,37,41,43,49$ | Explicit finite constructions; q=27 separately retained as known Dawson deduction with historical certificate |
 | BH-003 | $q\ge23\Rightarrow GH(16q;EA(q)), BH(16q,p)$ | Uniform sufficient threshold |
 | BH-004 | $q\ge71\Rightarrow GH(32q;EA(q)), BH(32q,p)$ | Uniform sufficient threshold |
 | BH-005 | $q\ge271\Rightarrow GH(64q;EA(q)), BH(64q,p)$ | Uniform sufficient threshold |
