@@ -1,2 +1,70 @@
-# butson-hadamard-existence-survey
-Butson and generalized Hadamard matrix constructions, existence thresholds, classifications, proofs and reproducible finite-field certificates.
+# Butson Hadamard Matrix Existence Survey
+
+**v0.1.3 | Reviewed research archive**
+
+Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
+
+## Results at a glance
+
+Notation: $BH(N,p)$ has entries among the $p$th roots of unity and $HH^*=NI_N$. $GH(N;EA(q))$ has balanced pairwise row differences over the additive group of $\mathbb F_q$. Throughout the following results $q=p^e$ is an **odd prime power**.
+
+| ID | Statement | Scope |
+|---|---|---|
+| BH-001 | $q\equiv3\pmod4\Rightarrow GH(q(q+1);EA(q)), BH(q(q+1),p)$ | General family; candidate, historical exceptions covered |
+| BH-002 | $GH(12q;EA(q))$ and $BH(12q,p)$ for $q=11,17,19,23,25,27,29,31,37,41,43,49$ | Explicit finite constructions |
+| BH-003 | $q\ge23\Rightarrow GH(16q;EA(q)), BH(16q,p)$ | Uniform sufficient threshold |
+| BH-004 | $q\ge71\Rightarrow GH(32q;EA(q)), BH(32q,p)$ | Uniform sufficient threshold |
+| BH-005 | $q\ge271\Rightarrow GH(64q;EA(q)), BH(64q,p)$ | Uniform sufficient threshold |
+| BH-006, BH-007 | Asymptotic effective bounds, including $2^{(1/2+o(1))k/\log_2 k}$ for fixed $a$, $k=a2^m$ | Sufficient bounds, not optimum |
+| BH-008 | $BH(12p,p)$ for prime $p=11$ or $p\ge17$ | Mixed new constructions and literature |
+| BH-009 | $GH(12q;EA(q))$, $q=11$ or $q\ge17$ | Mixed literature/construction; implies $BH(12q,p)$ |
+| BH-010 | $GH(20q;EA(q))$, $BH(20q,p)$ for $q=179,241,281$ or $q\ge421$, $q\equiv1\pmod{20}$ | Exact finite and analytic sufficient construction; partial prior overlap |
+
+- [Precise theorem conditions and statements](research/theorems.csv)
+- [26 selected concrete construction records (19 original/recovered core and 7 endpoints or exceptions)](research/parameters.csv)
+- [Certificate-level finite parameter index](research/certificate-parameters.csv): includes original 16/32/64 point sets and 9,487 index-20 Paley sections, not independent novelty counts.
+- [Proof modules](proofs/README.md) and [verification](verification/README.md)
+- [References and source locators](literature/README.md), [coverage review](audit/coverage.md)
+- [Walsh–Weil model-specific results](supplement/model-results.csv), **not global nonexistence**.
+
+The GH-to-BH implication follows from the nontrivial additive character. For prime $q=p$, the two notions are equivalent; for $e>1$, existence of a single BH does not imply the full field GH condition.
+
+## Reproducibility
+
+Install Python 3.10+ and `requirements.txt`. Run:
+```bash
+python verification/V4_preserved/verify_v3.py
+python verification/V4_preserved/verify_additional.py
+python verification/V4_preserved/GH32/verify32.py
+python verification/V4_preserved/GH64/verify.py
+python verification/V4_preserved/GH64/small.py
+```
+The last point-set verifiers establish sufficient construction conditions, not an entry-by-entry expansion of gigantic matrices. See the verifier documentation for additional Walsh-model tests.
+
+## Status
+Core statements and code are recovered from the 2026-12-24 V5 research notes. We distinguish mathematical certificates from bibliographic novelty: a missing direct match is not proof of priority. The index-12 theorem includes both previously known and candidate cases. No general nonexistence claim is made for $BH(156,13)$ or any excluded Walsh model.
+
+Related repository: [complex-hadamard-matrix-results](https://github.com/GeXi-hub/complex-hadamard-matrix-results) (general complex matrices, Fourier phase constructions, MUB and rigidity). See [release checklist](RELEASE_CHECKLIST.md).
+
+## Recovered historical results in v0.1.1
+- [Eight restricted-model records](supplement/recovered-results.csv): group-developed core and whole-group restrictions, quadratic block sign/permutation and SL(2,p) criteria, paired-row obstruction, and the fixed 4×4 Butson complete-frequency QMOA certificate.
+- [Full dated public-source coverage review](audit/coverage-2026-12-24.md) and [per-ID status](audit/coverage-register.csv).
+- [Cross-project held entry](supplement/cross-project-hold.md) is documented but not attributed or copied into the research body.
+- Actual v0.1.1 auxiliary reruns: [log](audit/recovered-verification.log). 
+
+## Restored / newly audited in v0.1.2
+- BH-009 no longer excludes q=27: the original GH(324;EA(27)) certificate was regenerated and all 52,326 row pairs passed.
+- BH-010: GH(20q;EA(q)) and BH(20q,p) for q=179,241,281, or q≥421, q≡1 mod20, q=p^e. See [proof and verification](proofs/index20.md); known Paley lift, reduced threshold candidate.
+- [Kernel classification](classification/README.md): eight indexed statements, including counts in BH(27,3) and arbitrary odd-prime cubic families. These are not new order-existence claims.
+- [Second audit and coverage corrections](audit/coverage-round2-2026-12-24.md) supersede historical v0.1.1 notes. No GitHub or Zenodo upload.
+
+## v0.1.3 review
+- [Per-ID proof review, coverage corrections, and fresh verification logs](audit/final-audit-2026-12-24.md).
+- Dawson (1985) already implies **both GH(324;EA(27)) and BH(324,3)** by group quotient. The explicit matrix still passes; it is no longer a candidate new existence parameter. Other large-range literature overlap remains labeled.
+- No additional completed independent existence theorem or classification was recovered from the parallel-session inventory; BH(106,6), BH(118,6), BH(202,6) have explicit prior sources. See the final audit.
+- BHR-008 remains a restricted historical computer-assisted model record, not a standalone generalized Hadamard theorem. Full proof reduction from its original manuscript has not been independently rederived.
+- The active index still has 10 main GH/BH, 8 kernel classification, 4 Walsh-model and 8 restricted records. All 26 selected constructions and 58,804 point-set/section entries are retained, not counted as independent novelty. A publication owner must confirm the remaining rights/citation items.
+
+## Citation and licensing
+
+Author attribution: **gexi**. Cite the exact version and result ID using [CITATION.cff](CITATION.cff). Original code: [MIT](LICENSE-CODE); original proofs and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights retained. [ChatGPT assistance](AI_ASSISTANCE.md) is disclosed separately.
