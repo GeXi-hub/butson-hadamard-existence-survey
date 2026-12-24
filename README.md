@@ -8,6 +8,19 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## Live research increment — 25 December 2026
+
+13 additional or strengthened research groups (BH-016–028): three GH/BH existence families, a general necessary bound, five nonexistence statements, and four conditional structural results for the unresolved 32-order high-phase problem.
+
+- GH index 28: odd prime powers q≥631 and 16 smaller fields. GH index 36: q≥9967 and three smaller fields.
+- Explicit sufficient bound for real Hadamard orders h≥36.
+- Two-prime phase obstructions, including s≤3 for arbitrary exponents, s=4,5 with first q-power, and the independent orders 27 and 36.
+- Conditional constraints on BH(32,7^a 5^b), not general nonexistence.
+
+[Statements and scope](RESEARCH_UPDATE_2026-12-25.md) · [Proof and verification notes](DEC25_PROOF_NOTES.md) · [CSV index](DEC25_RESULTS.csv) · [Living atlas](https://gexi-hub.github.io/hadamard-existence-atlas/).
+
+No new DOI, archive overwrite, or full manuscript publication.
+
 ## Live research increment — 24 December 2026
 
 Five reviewed result groups (BH-011–015) are recorded separately from the frozen V0.1.3 archive:
