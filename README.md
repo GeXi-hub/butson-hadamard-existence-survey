@@ -1,5 +1,9 @@
 # Butson Hadamard Matrix Existence Survey
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599331.svg)](https://doi.org/10.5281/zenodo.25599331)
+
+**Permanent archive:** [V0.1.3](https://doi.org/10.5281/zenodo.25599331) · [All versions](https://doi.org/10.5281/zenodo.25599330) · [Archived GitHub snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/2b84d3fa6b62fb470648d6866bd6fd5ab263bc4b) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+
 **v0.1.3 | Reviewed research archive**
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
@@ -56,14 +60,14 @@ Related repository: [complex-hadamard-matrix-results](https://github.com/GeXi-hu
 - BH-009 no longer excludes q=27: the original GH(324;EA(27)) certificate was regenerated and all 52,326 row pairs passed.
 - BH-010: GH(20q;EA(q)) and BH(20q,p) for q=179,241,281, or q≥421, q≡1 mod20, q=p^e. See [proof and verification](proofs/index20.md); known Paley lift, reduced threshold candidate.
 - [Kernel classification](classification/README.md): eight indexed statements, including counts in BH(27,3) and arbitrary odd-prime cubic families. These are not new order-existence claims.
-- [Second audit and coverage corrections](audit/coverage-round2-2026-12-24.md) supersede historical v0.1.1 notes. No GitHub or Zenodo upload.
+- [Second audit and coverage corrections](audit/coverage-round2-2026-12-24.md) supersede historical v0.1.1 notes. Historical audit completed before publication.
 
 ## v0.1.3 review
 - [Per-ID proof review, coverage corrections, and fresh verification logs](audit/final-audit-2026-12-24.md).
 - Dawson (1985) already implies **both GH(324;EA(27)) and BH(324,3)** by group quotient. The explicit matrix still passes; it is no longer a candidate new existence parameter. Other large-range literature overlap remains labeled.
 - No additional completed independent existence theorem or classification was recovered from the parallel-session inventory; BH(106,6), BH(118,6), BH(202,6) have explicit prior sources. See the final audit.
 - BHR-008 remains a restricted historical computer-assisted model record, not a standalone generalized Hadamard theorem. Full proof reduction from its original manuscript has not been independently rederived.
-- The active index still has 10 main GH/BH, 8 kernel classification, 4 Walsh-model and 8 restricted records. All 26 selected constructions and 58,804 point-set/section entries are retained, not counted as independent novelty. A publication owner must confirm the remaining rights/citation items.
+- The active index still has 10 main GH/BH, 8 kernel classification, 4 Walsh-model and 8 restricted records. All 26 selected constructions and 58,804 point-set/section entries are retained, not counted as independent novelty. Public author attribution, licensing and citation are recorded above.
 
 ## Citation and licensing
 
