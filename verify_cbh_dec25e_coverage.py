@@ -1,4 +1,4 @@
-"""Increment audit: preserve all 41 previous exact exclusions; 9 new, 14 residual.
+"""Increment audit: preserve all 41 previous exact exclusions; 9 new, 14 residual. Provenance reclassified for CBH(99,11).
 Uses the prior public 64-point snapshot and criterion tests; no global priority claim.
 """
 from verify_cbh_dec25d_coverage import ROWS,old,length_feasible,classify,solved
@@ -19,8 +19,14 @@ assert len(all_solved)==50 and len(residual)==14
 assert all((36,h) in all_solved for h in ROWS[36])
 prior=[(n,h) for n,h in residual if old(n,h) or not length_feasible(n,h)]
 assert prior==[(90,70)] and 90%2==0 and 90%4!=0 and 70%4!=0
+# Theorem C(i) and its explicit corollary: n=11*3**2, h=11.
+prior_overlap={(99,11)}
+assert prior_overlap <= all_solved
+research_candidates=all_solved-prior_overlap
+prior_all=sorted(set(prior)|prior_overlap)
+assert len(research_candidates)==49 and len(prior_all)==2
 undetermined=[x for x in residual if x not in prior]
 assert len(undetermined)==13
-print('50 research exclusions + 1 public prime-once exclusion + 13 unclassified = 64.')
-print('Public only:',prior)
+print('49 research candidates + 2 publicly covered exclusions + 13 unclassified = 64.')
+print('Public covered:',prior_all)
 print('Residual:',undetermined)

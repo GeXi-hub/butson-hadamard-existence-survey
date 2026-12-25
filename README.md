@@ -10,7 +10,7 @@ Research result index, mathematical proofs, finite-field certificates and biblio
 
 ## Circulant Butson classifications — 25 December 2026 (fourth increment)
 
-**BH-035–041:** Seven reviewed register entries (an endpoint extension, five families, and a finite-field-certified point), including **41 distinct snapshot-relative cyclic nonexistence pairs**. This does not add 41 independent theorems; none is an unrestricted BH nonexistence assertion.
+**BH-035–041:** Seven reviewed register entries (an endpoint extension, five families, and a finite-field-certified point), including **41 distinct snapshot-relative cyclic nonexistence pairs** (40 research candidates and one public-theory overlap). This does not add 41 independent theorems; none is an unrestricted BH nonexistence assertion.
 
 - BH-035 completes the p=5 necessity in BH-033 (order 100); for even phases the known criterion is now complete.
 - BH-036–037 exclude the stated even phases missing 3 and classify higher three-power phases at order 36, with E1-covered odd-phase branches excluded from the new-result count.
@@ -19,7 +19,7 @@ Research result index, mathematical proofs, finite-field certificates and biblio
 
 [Order 36/100 proofs](DEC25D_CBH_36_100_PROOF.md) · [Multiplier and finite-field proofs](DEC25D_CBH_DESCENT_PROOF.md) · [Seven register entries](DEC25D_CBH_RESULTS.csv) · [41 distinct parameter exclusions](DEC25D_CBH_POINTS.csv) · [Independent exact replay and coverage check](DEC25D_CBH_RECHECK.log).
 
-The 41 pairs are present in the pinned acprk 64-case snapshot and lie outside the checked E1, prime-once and Do Duc Theorem 3.3 obstructions. The earlier E1 exclusions (36,15), (36,75), known pure-prime-square classification, and known sufficiency are credited rather than claimed as new. BH-034 remains a public-theory deduction, not a novelty claim. The unretrieved LCZ 2025 paper and Zhao thesis prevent global priority certification; additional unreplayed claims remain deferred. No new DOI.
+The 41 pairs are present in the pinned acprk 64-case snapshot and lie outside the checked E1, prime-once and Do Duc Theorem 3.3 obstructions. A later source check identifies CBH(99,11) as already excluded by [Theorem C(i) and its explicit corollary](https://github.com/acprk/butson-hadamard-prime-once/blob/f1660eb289df4a87f9cce0271775b4fcfe1c34bb/paper/sections/035-ramified.tex#L7-L53); the BH-038 proof is retained as an independent argument, not a new parameter claim. The earlier E1 exclusions (36,15), (36,75), known pure-prime-square classification, and known sufficiency are credited rather than claimed as new. BH-034 remains a public-theory deduction, not a novelty claim. The unretrieved LCZ 2025 paper and Zhao thesis prevent global priority certification; additional unreplayed claims remain deferred. No new DOI.
 
 ## Circulant Butson classifications — 25 December 2026 (third increment)
 
@@ -128,8 +128,8 @@ Author attribution: **gexi**. Cite the exact version and result ID using [CITATI
 
 ## Live circulant update — 25 December 2026 (fifth increment)
 
-[Proofs BH-042–045](DEC25E_CBH_PROOF.md) and [BH-046](DEC25E_CBH100_PROOF.md) add the remaining seven order-36 exclusions and two order-100 exclusions to the previous 41-point list relative to the fixed public 64-item snapshot. All eight snapshot rows of order 36 are now excluded; **50 of 64** are excluded in this register, with one additional row (90,70) excluded by the public prime-once theorem (2 divides 90 exactly once and 4 does not divide 70), not counted as our result, and 13 unclassified. This is not a worldwide open-problem or originality count.
+[Proofs BH-042–045](DEC25E_CBH_PROOF.md) and [BH-046](DEC25E_CBH100_PROOF.md) add the remaining seven order-36 exclusions and two order-100 exclusions to the previous 41-point list relative to the fixed public 64-item snapshot. All eight snapshot rows of order 36 are now excluded; **49 research candidates + 2 publicly covered pairs + 13 unclassified = 64**. The two public exclusions are CBH(90,70) by Theorem S′ and CBH(99,11) by [Theorem C(i)](https://github.com/acprk/butson-hadamard-prime-once/blob/f1660eb289df4a87f9cce0271775b4fcfe1c34bb/paper/sections/035-ramified.tex#L7-L53). In total, 51 snapshot pairs are excluded. The historical independent BH-038 argument for (99,11) is retained. This is not a worldwide open-problem or originality count.
 
 [Five scoped records](DEC25E_CBH_RESULTS.csv) · [Nine distinct point additions](DEC25E_CBH_POINTS.csv) · [Exact replay log](DEC25E_CBH_RECHECK.log) · [Coverage check](verify_cbh_dec25e_coverage.py) · [Circulant atlas](https://gexi-hub.github.io/hadamard-existence-atlas/circulant.html#snapshot-50).
 
-No unrestricted BH/GH conclusions follow from CBH nonexistence. Prior sufficiency, BH-034's large-prime range, and E1 and the prime-once subfamilies are not re-counted as novelty. Full global priority comparison is pending the two unavailable full texts. The frozen V0.1.3 DOI and ordinary BH/GH atlas remain unchanged.
+No unrestricted BH/GH conclusions follow from CBH nonexistence. Prior sufficiency, BH-034's large-prime range, and E1, Theorem C(i), and the prime-once subfamilies are not re-counted as novelty. Full global priority comparison is pending the two unavailable full texts. The frozen V0.1.3 DOI and ordinary BH/GH atlas remain unchanged.

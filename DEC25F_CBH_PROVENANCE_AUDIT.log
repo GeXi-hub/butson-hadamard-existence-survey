@@ -1,0 +1,55 @@
+CBH(36,45): BH-037, audited snapshot-relative exclusion
+CBH(45,35): BH-038, audited snapshot-relative exclusion
+CBH(45,40): BH-038, audited snapshot-relative exclusion
+CBH(45,70): BH-038, audited snapshot-relative exclusion
+CBH(45,80): BH-038, audited snapshot-relative exclusion
+CBH(45,100): BH-038, audited snapshot-relative exclusion
+CBH(63,35): BH-038, audited snapshot-relative exclusion
+CBH(63,56): BH-038, audited snapshot-relative exclusion
+CBH(63,70): BH-038, audited snapshot-relative exclusion
+CBH(72,8): BH-039, audited snapshot-relative exclusion
+CBH(72,16): BH-039, audited snapshot-relative exclusion
+CBH(72,20): BH-039, audited snapshot-relative exclusion
+CBH(72,32): BH-039, audited snapshot-relative exclusion
+CBH(72,40): BH-039, audited snapshot-relative exclusion
+CBH(72,44): BH-039, audited snapshot-relative exclusion
+CBH(72,64): BH-039, audited snapshot-relative exclusion
+CBH(72,68): BH-039, audited snapshot-relative exclusion
+CBH(72,80): BH-039, audited snapshot-relative exclusion
+CBH(72,88): BH-039, audited snapshot-relative exclusion
+CBH(72,92): BH-039, audited snapshot-relative exclusion
+CBH(72,100): BH-039, audited snapshot-relative exclusion
+CBH(90,20): BH-038, audited snapshot-relative exclusion
+CBH(90,40): BH-038, audited snapshot-relative exclusion
+CBH(90,80): BH-038, audited snapshot-relative exclusion
+CBH(90,100): BH-038, audited snapshot-relative exclusion
+CBH(99,11): BH-038, audited snapshot-relative exclusion
+CBH(99,22): BH-038, audited snapshot-relative exclusion
+CBH(99,44): BH-038, audited snapshot-relative exclusion
+CBH(99,55): BH-038, audited snapshot-relative exclusion
+CBH(99,77): BH-040, audited snapshot-relative exclusion
+CBH(99,88): BH-038, audited snapshot-relative exclusion
+CBH(100,48): BH-035, audited snapshot-relative exclusion
+CBH(100,62): BH-035, audited snapshot-relative exclusion
+CBH(100,66): BH-035, audited snapshot-relative exclusion
+CBH(100,72): BH-035, audited snapshot-relative exclusion
+CBH(100,77): BH-035, audited snapshot-relative exclusion
+CBH(100,84): BH-035, audited snapshot-relative exclusion
+CBH(100,88): BH-035, audited snapshot-relative exclusion
+CBH(100,93): BH-035, audited snapshot-relative exclusion
+CBH(100,96): BH-035, audited snapshot-relative exclusion
+CBH(100,99): BH-035, audited snapshot-relative exclusion
+41 distinct mathematical exclusions; 40 research candidates, one previously covered by Theorem C(i): CBH(99,11).
+E1 overlap CBH(36,15), CBH(36,75) excluded; prime-square order d=1 excluded as public.
+CBH(36,21): BH-042, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(36,52): BH-044, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(36,56): BH-045, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(36,63): BH-042, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(36,65): BH-043, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(36,70): BH-043, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(36,77): BH-043, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(100,55): BH-046, no direct E1/prime-once/Do Duc 3.3 or length overlap
+CBH(100,75): BH-046, no direct E1/prime-once/Do Duc 3.3 or length overlap
+49 research candidates + 2 publicly covered exclusions + 13 unclassified = 64.
+Public covered: [(90, 70), (99, 11)]
+Residual: [(60, 15), (60, 45), (60, 75), (72, 26), (72, 35), (72, 52), (72, 56), (72, 65), (72, 70), (72, 77), (72, 91), (72, 95), (84, 63)]

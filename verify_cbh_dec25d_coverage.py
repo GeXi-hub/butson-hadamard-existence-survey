@@ -62,8 +62,8 @@ assert e1(36,15) and e1(36,75)
 from collections import Counter
 assert Counter(r for _,_,r in solved)=={'BH-035':10,'BH-037':1,'BH-038':17,'BH-039':12,'BH-040':1}
 for n,h,r in solved:print(f'CBH({n},{h}): {r}, audited snapshot-relative exclusion')
-print('41 / 64 distinct; no E1, prime-once or Do Duc Theorem 3.3 direct coverage; length test allows all.')
+print('41 distinct mathematical exclusions; 40 research candidates, one previously covered by Theorem C(i): CBH(99,11).')
 print('E1 overlap CBH(36,15), CBH(36,75) excluded; prime-square order d=1 excluded as public.')
 if __name__=='__main__':
     with open('DEC25D_CBH_POINTS.csv','w',newline='') as f:
-        w=csv.writer(f);w.writerow(['n','h','structure','status','rule','coverage']);w.writerows((n,h,'CBH','nonexistence',r,'snapshot_relative_priority_pending') for n,h,r in solved)
+        w=csv.writer(f);w.writerow(['n','h','structure','status','rule','coverage']);w.writerows((n,h,'CBH','nonexistence',r,'public_theorem_C_i' if (n,h)==(99,11) else 'snapshot_relative_priority_pending') for n,h,r in solved)

@@ -24,7 +24,7 @@ n,h,structure,status,rule,coverage
 90,40,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
 90,80,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
 90,100,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
-99,11,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
+99,11,CBH,nonexistence,BH-038,public_theorem_C_i
 99,22,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
 99,44,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
 99,55,CBH,nonexistence,BH-038,snapshot_relative_priority_pending
