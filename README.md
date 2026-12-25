@@ -8,6 +8,14 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## Circulant Butson classifications — 25 December 2026 (third increment)
+
+**BH-031–034:** independently checked classification notes for circulant CBH only. For odd primes p, CBH(2p²,h) exists iff 4p divides h. For primes p>3, CBH(3p²,h) exists iff 3p divides h. For primes p≥7, CBH(4p²,h) requires p to divide h; for even h, existence is equivalent to 2p dividing h. The fourth entry, CBH(100,2^c 5^a q^b) for q>20 prime and a,b≥1, exists iff c≥1, by a direct public-theory deduction. The p=5 fourfold necessity and remaining odd-phase candidates are not asserted. These findings do not exclude unrestricted BH matrices. The three checked original-proof ranges remain priority candidates, not first-discovery claims.
+
+[Statements, complete proofs, coverage and finite check](DEC25C_CIRCULANT_PROOF_NOTES.md) · [Circulant atlas](https://gexi-hub.github.io/hadamard-existence-atlas/circulant.html). No new DOI.
+
+
+
 ## Live proof supplement — 25 December 2026 (second increment)
 
 **BH-029–030:** the V7 explicit sufficient bounds for index 16h, and Parseval-based analytic thresholds for indices 32 and 64. The latter reduce finite-domain certificate requirements from 1,591 to 272 and 47,715 to 27,476 without altering the archived existence ranges. No new qualitative asymptotic claim.
