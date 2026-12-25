@@ -128,7 +128,7 @@ Author attribution: **gexi**. Cite the exact version and result ID using [CITATI
 
 ## Live circulant update — 25 December 2026 (fifth increment)
 
-[Proofs BH-042–045](DEC25E_CBH_PROOF.md) and [BH-046](DEC25E_CBH100_PROOF.md) add the remaining seven order-36 exclusions and two order-100 exclusions to the previous 41-point list relative to the fixed public 64-item snapshot. All eight snapshot rows of order 36 are now excluded; **50 of 64** are excluded in this register, with 14 not classified by these audited results. This is not a worldwide open-problem or originality count.
+[Proofs BH-042–045](DEC25E_CBH_PROOF.md) and [BH-046](DEC25E_CBH100_PROOF.md) add the remaining seven order-36 exclusions and two order-100 exclusions to the previous 41-point list relative to the fixed public 64-item snapshot. All eight snapshot rows of order 36 are now excluded; **50 of 64** are excluded in this register, with one additional row (90,70) excluded by the public prime-once theorem (2 divides 90 exactly once and 4 does not divide 70), not counted as our result, and 13 unclassified. This is not a worldwide open-problem or originality count.
 
 [Five scoped records](DEC25E_CBH_RESULTS.csv) · [Nine distinct point additions](DEC25E_CBH_POINTS.csv) · [Exact replay log](DEC25E_CBH_RECHECK.log) · [Coverage check](verify_cbh_dec25e_coverage.py) · [Circulant atlas](https://gexi-hub.github.io/hadamard-existence-atlas/circulant.html#snapshot-50).
 

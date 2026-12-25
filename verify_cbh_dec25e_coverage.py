@@ -17,5 +17,10 @@ all_solved=existing|{(n,h) for n,h,r in new}
 residual=sorted(full-all_solved)
 assert len(all_solved)==50 and len(residual)==14
 assert all((36,h) in all_solved for h in ROWS[36])
-print('50 unique exclusions / 64; 14 unclassified relative to this register, not global open cases.')
-print('Residual:',residual)
+prior=[(n,h) for n,h in residual if old(n,h) or not length_feasible(n,h)]
+assert prior==[(90,70)] and 90%2==0 and 90%4!=0 and 70%4!=0
+undetermined=[x for x in residual if x not in prior]
+assert len(undetermined)==13
+print('50 research exclusions + 1 public prime-once exclusion + 13 unclassified = 64.')
+print('Public only:',prior)
+print('Residual:',undetermined)
