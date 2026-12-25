@@ -25,6 +25,8 @@ All four entries give mathematical statements and scope, not four globally verif
 
 A phase sequence a on a finite cyclic group is perfect when its periodic autocorrelation at each nonzero shift is zero. Equivalently every Fourier transform value has squared modulus equal to the group order; such a sequence generates a circulant Butson matrix. On C_(p²), write x=t+py (0≤t,y<p) and use a(x)=ζ_p^(ty). For a shift u+pv with u≠0 the sum over y cancels (the carry from t+u only affects a factor independent of y); for u=0 and v≠0 the sum over t cancels. Perfect sequences on C_2, C_3 and C_4 are respectively (1,i), (1,ζ_3,ζ_3) and (1,1,1,-1). Products on coprime cyclic factors are perfect. Thus the sufficient directions for BH-031, BH-032 and the even-phase assertion of BH-033 are known constructions, as is CBH(100,10).
 
+<a name="bh-031-proof"></a>
+
 ## BH-031: necessity of p-divisibility
 
 Suppose that p does not divide h. Index the sequence by C_2 × C_(p²), write f_±(x)=a_(0,x) ± a_(1,x), ξ=ζ_(p²), ω=ξ^p and X_±=Σ_x f_±(x)ξ^x. Both X_± times their complex conjugates equal 2p². Put K=Q(ζ_h), which is unramified at p. At each prime P of K over p, extend the valuation to K(ξ), normalizing v(ξ−1)=1, so v(p)=e=p(p−1).
@@ -36,6 +38,9 @@ In the residue field, write the pair of phase roots as (a,b). For each t, we kno
 For each sign separately, write f_±(t+py)=c_t+d_t·1_(S_t)(y), using d_t=0 for a constant block and 1≤|S_t|≤p−1 otherwise. Then X_±=Σ_t ξ^t d_t Σ_(y∈S_t)ω^y. The nonempty proper subset sums are units at p, as their reductions are |S_t|. Let m=min_(t:d_t≠0) v_P(d_t) and m′=min v_P(conj(d_t)), with v_P(p)=1. A nonzero minimum is available for each sign since X_±≠0. After dividing by p^m, the leading reduction is a nonzero polynomial of degree ≤p−1 in ξ. The factors Σω^y differ from their integer residues by multiples of ξ−1 of valuation ≥p; consequently the order of vanishing about ξ=1 is precisely some r∈[0,p−1]. This proves v(X_±)=em+r. The conjugate argument (using ξ^−1 as uniformizer) gives v(conj(X_±))=em′+r′ with 0≤r′≤p−1. The norm equation yields e(m+m′)+r+r′=2e, and 2p−2<e. Hence m+m′=2 and r=r′=0. At every P, every coefficient difference d_t therefore satisfies v_P(d_t·conj(d_t))≥2; globally p² divides that product.
 
 There must be a block with different original pairs (a,b),(c,d), since otherwise the entire sequence is periodic by p in its second coordinate. Apply the last divisibility statement to D_+=(a+b)−(c+d) and D_−=(a−b)−(c−d), including the case D_±=0. Their squared magnitudes sum to 2(|a−c|²+|b−d|²). As p is odd, β=(|a−c|²+|b−d|²)/p² is a nonzero algebraic integer. Every embedding of K maps roots of unity to roots of unity and commutes with conjugation, so every conjugate of β is positive and ≤8/p²<1. Its absolute norm is then strictly between zero and one, impossible for a nonzero algebraic integer. This proves p|h. The prime-once theorem at ell=2 gives 4|h. The construction above proves the converse.
+
+<a name="bh-032-proof"></a>
+<a name="bh-033-proof"></a>
 
 ## BH-032 and the checked restriction of BH-033: a short-support norm bound
 
@@ -78,6 +83,8 @@ Consequently X=ξ^tY with Y∈K, for k=3 at p≥5 and for k=4 at p≥7.
 If p∤h and a perfect sequence exists on C_k×C_(p²), write it as a_(j,x) with 0≤j<k and 0≤x<p². Put m=lcm(k,h), so p∤m. For each s∈C_k put f_s(x)=Σ_j ζ_k^(sj)a_(j,x). Its Fourier value X_s at ξ has X_s·conj(X_s)=kp². The preceding descent says the expansion in the K-basis 1,ξ,…,ξ^(p−1) has just one nonzero coefficient. The coefficient of ξ^t is Σ_y f_s(t+py)ω^y. For every other t this sum is zero, and f_s(t+py) is independent of y: the minimal polynomial of ω over Q(ζ_m) is 1+X+⋯+X^(p−1), since p∤m. Each s thus allows at most one nonconstant t-block. By inverse discrete Fourier transform on C_k, at most k blocks of the original sequence are nonconstant in y across its k physical coordinates.
 
 However summing its autocorrelations at shifts (0,pv) over v∈C_p gives the exact energy identity Σ_(t,j)|Σ_y a_(j,t+py)|²=kp². A t-block constant in y for each j contributes kp² by itself. At most one such block can occur. Thus p≤k+1, contradicting p≥5 for k=3 and p≥7 for k=4. This proves p|h in both specified ranges. At k=3 the prime-once obstruction at ell=3 gives 3|h. The product constructions finish BH-032 and the even-phase portion of BH-033.
+
+<a name="bh-034-proof"></a>
 
 ## BH-034: direct public-theory deduction
 
