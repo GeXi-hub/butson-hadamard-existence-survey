@@ -8,6 +8,12 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## Live proof supplement — 25 December 2026 (second increment)
+
+**BH-029–030:** the V7 explicit sufficient bounds for index 16h, and Parseval-based analytic thresholds for indices 32 and 64. The latter reduce finite-domain certificate requirements from 1,591 to 272 and 47,715 to 27,476 without altering the archived existence ranges. No new qualitative asymptotic claim.
+
+[Precise statements](RESEARCH_UPDATE_2026-12-25B.md) · [Standalone proof](DEC25B_PROOF_NOTES.md) · [CSV](DEC25B_RESULTS.csv) · [Exact verifier and log](verify_dec25b.py) ([replay](DEC25B_RECHECK.log)).
+
 ## Live research increment — 25 December 2026
 
 13 additional or strengthened research groups (BH-016–028): three GH/BH existence families, a general necessary bound, five nonexistence statements, and four conditional structural results for the unresolved 32-order high-phase problem.

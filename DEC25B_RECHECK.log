@@ -1,0 +1,7 @@
+h=2, ell=6, Q=2900: U<57/1250, L>59/1250
+h=4, ell=7, Q=550000: U<127/500000, L>283/1000000
+All rational endpoint checks passed.
+GH32: 270 standard records + 2 explicit domains = 272 required; full archive 1589.
+GH64: 27470 standard records + 6 explicit domains = 27476 required; full archive 47709.
+73 explicit GH32 certificate passed
+81 explicit GH32 certificate passed
