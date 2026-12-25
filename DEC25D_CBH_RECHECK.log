@@ -1,0 +1,78 @@
+Independent replay, 25 December 2026
+Python 3.12.16
+g++ (Debian 14.2.0-19) 14.2.0
+dfbb07a3dc08b1f4e91b0feeeb1006b1726ccbc5a10b30b41789f4fbf93f6483  verify_cbh_p5_trace.py
+d7bb46fd3c71aca79db07600f510d3209cc6f2cff49aa7b959f53d88ee2d077a  verify_cbh99_77.cpp
+f4174d5dc1514fcdc75f6e5bb2dd80b4b0f09c2632fd0024cf1f3ae38db24167  verify_cbh_dec25d_coverage.py
+--- Rational certificate (exit 0) ---
+interval [15818,15819]/100000: signs -+, bound PASS
+interval [25608,25609]/100000: signs +-, bound PASS
+interval [45149,45150]/100000: signs -+, bound PASS
+interval [53952,53953]/100000: signs +-, bound PASS
+interval [65902,65903]/100000: signs -+, bound PASS
+interval [141819,141820]/100000: signs +-, bound PASS
+interval [161462,161463]/100000: signs -+, bound PASS
+interval [177303,177304]/100000: signs +-, bound PASS
+interval [225095,225096]/100000: signs -+, bound PASS
+interval [301094,301095]/100000: signs +-, bound PASS
+interval [334282,334283]/100000: signs -+, bound PASS
+interval [367979,367980]/100000: signs +-, bound PASS
+interval [414332,414333]/100000: signs -+, bound PASS
+p=5 exact amplitude inequalities: PASS
+p=5: four-point sets with no unique difference = 5; PASS
+p=7: four-point sets with no unique difference = 14; PASS
+p=11: four-point sets with no unique difference = 0; PASS
+p=13: four-point sets with no unique difference = 0; PASS
+p=17: four-point sets with no unique difference = 0; PASS
+p=19: four-point sets with no unique difference = 0; PASS
+p=23: four-point sets with no unique difference = 0; PASS
+p=29: four-point sets with no unique difference = 0; PASS
+p=31: four-point sets with no unique difference = 0; PASS
+All exact checks passed.
+--- Finite fields (both exit 0) ---
+700001149 PASS h=77 size 1976 matches 1236 hit 0
+840002857 PASS h=77 size 1976 matches 1152 hit 0
+--- Coverage (exit 0) ---
+CBH(36,45): BH-037, audited snapshot-relative exclusion
+CBH(45,35): BH-038, audited snapshot-relative exclusion
+CBH(45,40): BH-038, audited snapshot-relative exclusion
+CBH(45,70): BH-038, audited snapshot-relative exclusion
+CBH(45,80): BH-038, audited snapshot-relative exclusion
+CBH(45,100): BH-038, audited snapshot-relative exclusion
+CBH(63,35): BH-038, audited snapshot-relative exclusion
+CBH(63,56): BH-038, audited snapshot-relative exclusion
+CBH(63,70): BH-038, audited snapshot-relative exclusion
+CBH(72,8): BH-039, audited snapshot-relative exclusion
+CBH(72,16): BH-039, audited snapshot-relative exclusion
+CBH(72,20): BH-039, audited snapshot-relative exclusion
+CBH(72,32): BH-039, audited snapshot-relative exclusion
+CBH(72,40): BH-039, audited snapshot-relative exclusion
+CBH(72,44): BH-039, audited snapshot-relative exclusion
+CBH(72,64): BH-039, audited snapshot-relative exclusion
+CBH(72,68): BH-039, audited snapshot-relative exclusion
+CBH(72,80): BH-039, audited snapshot-relative exclusion
+CBH(72,88): BH-039, audited snapshot-relative exclusion
+CBH(72,92): BH-039, audited snapshot-relative exclusion
+CBH(72,100): BH-039, audited snapshot-relative exclusion
+CBH(90,20): BH-038, audited snapshot-relative exclusion
+CBH(90,40): BH-038, audited snapshot-relative exclusion
+CBH(90,80): BH-038, audited snapshot-relative exclusion
+CBH(90,100): BH-038, audited snapshot-relative exclusion
+CBH(99,11): BH-038, audited snapshot-relative exclusion
+CBH(99,22): BH-038, audited snapshot-relative exclusion
+CBH(99,44): BH-038, audited snapshot-relative exclusion
+CBH(99,55): BH-038, audited snapshot-relative exclusion
+CBH(99,77): BH-040, audited snapshot-relative exclusion
+CBH(99,88): BH-038, audited snapshot-relative exclusion
+CBH(100,48): BH-035, audited snapshot-relative exclusion
+CBH(100,62): BH-035, audited snapshot-relative exclusion
+CBH(100,66): BH-035, audited snapshot-relative exclusion
+CBH(100,72): BH-035, audited snapshot-relative exclusion
+CBH(100,77): BH-035, audited snapshot-relative exclusion
+CBH(100,84): BH-035, audited snapshot-relative exclusion
+CBH(100,88): BH-035, audited snapshot-relative exclusion
+CBH(100,93): BH-035, audited snapshot-relative exclusion
+CBH(100,96): BH-035, audited snapshot-relative exclusion
+CBH(100,99): BH-035, audited snapshot-relative exclusion
+41 / 64 distinct; no E1, prime-once or Do Duc Theorem 3.3 direct coverage; length test allows all.
+E1 overlap CBH(36,15), CBH(36,75) excluded; prime-square order d=1 excluded as public.

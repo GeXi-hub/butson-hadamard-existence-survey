@@ -1,0 +1,8 @@
+id,structure,classification_kind,conditions,statement,priority_status,proof_file
+BH-035,CBH,endpoint_extension,"n=100; h>=1","CBH(100,h) implies 5 divides h; when h even iff 10 divides h",priority_candidate_endpoint_only,DEC25D_CBH_36_100_PROOF.md
+BH-036,CBH,nonexistence_family,"m>1; gcd(m,6)=1; c>=1; 3 does not divide ord_m(2)","CBH(36,2^c*m) does not exist",priority_candidate_even_phase_only,DEC25D_CBH_36_100_PROOF.md
+BH-037,CBH,iff_family,"m>1; gcd(m,6)=1; -1 in <3 mod m>; 3 does not divide ord_m(2); a>=2; c>=0","CBH(36,2^c*3^a*m) exists iff c>=1",priority_candidate_new_odd_range_only,DEC25D_CBH_36_100_PROOF.md
+BH-038,CBH,nonexistence_family,"p odd; r>=2; d>1 square-free; p does not divide d*h; per-prime descent conditions A or B","CBH(d*p^r,h) does not exist",priority_candidate_excluding_public_subcases,DEC25D_CBH_DESCENT_PROOF.md
+BH-039,CBH,nonexistence_family,"r>=2; h=2^a*m; gcd(m,6)=1; 3 does not divide ord_m(2)","CBH(8*3^r,h) does not exist",priority_candidate_excluding_public_subcases,DEC25D_CBH_DESCENT_PROOF.md
+BH-040,CBH,nonexistence_point,"n=99; h=77","CBH(99,77) does not exist",priority_candidate_exact_finite_field_certificate,DEC25D_CBH_DESCENT_PROOF.md
+BH-041,CBH,necessity_family,"p odd; r>=3; d>1; gcd(p,d)=1; d<p for odd r or d<p^2 for even r","CBH(d*p^r,h) requires p^ceil(r/2) divides h; square-free d gives complete classification",priority_candidate_excluding_known_prime_power_and_descent_subcases,DEC25D_CBH_DESCENT_PROOF.md

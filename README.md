@@ -8,6 +8,19 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## Circulant Butson classifications — 25 December 2026 (fourth increment)
+
+**BH-035–041:** Seven reviewed register entries (an endpoint extension, five families, and a finite-field-certified point), including **41 distinct snapshot-relative cyclic nonexistence pairs**. This does not add 41 independent theorems; none is an unrestricted BH nonexistence assertion.
+
+- BH-035 completes the p=5 necessity in BH-033 (order 100); for even phases the known criterion is now complete.
+- BH-036–037 exclude the stated even phases missing 3 and classify higher three-power phases at order 36, with E1-covered odd-phase branches excluded from the new-result count.
+- BH-038–039 establish square-free-multiplier and 8·3^r descent/energy obstructions; BH-040 gives the separate CBH(99,77) exact finite-field contradiction.
+- BH-041 covers repeated odd primes at exponent r≥3 under the stated multiplier size bounds; pure prime powers and known sufficient constructions are not counted as new.
+
+[Order 36/100 proofs](DEC25D_CBH_36_100_PROOF.md) · [Multiplier and finite-field proofs](DEC25D_CBH_DESCENT_PROOF.md) · [Seven register entries](DEC25D_CBH_RESULTS.csv) · [41 distinct parameter exclusions](DEC25D_CBH_POINTS.csv) · [Independent exact replay and coverage check](DEC25D_CBH_RECHECK.log).
+
+The 41 pairs are present in the pinned acprk 64-case snapshot and lie outside the checked E1, prime-once and Do Duc Theorem 3.3 obstructions. The earlier E1 exclusions (36,15), (36,75), known pure-prime-square classification, and known sufficiency are credited rather than claimed as new. BH-034 remains a public-theory deduction, not a novelty claim. The unretrieved LCZ 2025 paper and Zhao thesis prevent global priority certification; additional unreplayed claims remain deferred. No new DOI.
+
 ## Circulant Butson classifications — 25 December 2026 (third increment)
 
 **BH-031–034:** independently checked classification notes for circulant CBH only. For odd primes p, CBH(2p²,h) exists iff 4p divides h. For primes p>3, CBH(3p²,h) exists iff 3p divides h. For primes p≥7, CBH(4p²,h) requires p to divide h; for even h, existence is equivalent to 2p dividing h. The fourth entry, CBH(100,2^c 5^a q^b) for q>20 prime and a,b≥1, exists iff c≥1, by a direct public-theory deduction. The p=5 fourfold necessity and remaining odd-phase candidates are not asserted. These findings do not exclude unrestricted BH matrices. The three checked original-proof ranges remain priority candidates, not first-discovery claims.
