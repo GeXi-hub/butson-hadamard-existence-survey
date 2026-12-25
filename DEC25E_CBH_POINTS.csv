@@ -1,0 +1,10 @@
+n,h,structure,status,rule,coverage
+36,21,CBH,nonexistence,BH-042,snapshot_relative_priority_pending
+36,52,CBH,nonexistence,BH-044,snapshot_relative_priority_pending
+36,56,CBH,nonexistence,BH-045,snapshot_relative_priority_pending
+36,63,CBH,nonexistence,BH-042,snapshot_relative_priority_pending
+36,65,CBH,nonexistence,BH-043,snapshot_relative_priority_pending
+36,70,CBH,nonexistence,BH-043,snapshot_relative_priority_pending
+36,77,CBH,nonexistence,BH-043,snapshot_relative_priority_pending
+100,55,CBH,nonexistence,BH-046,snapshot_relative_priority_pending
+100,75,CBH,nonexistence,BH-046,snapshot_relative_priority_pending

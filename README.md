@@ -125,3 +125,11 @@ Related repository: [complex-hadamard-matrix-results](https://github.com/GeXi-hu
 ## Citation and licensing
 
 Author attribution: **gexi**. Cite the exact version and result ID using [CITATION.cff](CITATION.cff). Original code: [MIT](LICENSE-CODE); original proofs and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights retained. [ChatGPT assistance](AI_ASSISTANCE.md) is disclosed separately.
+
+## Live circulant update — 25 December 2026 (fifth increment)
+
+[Proofs BH-042–045](DEC25E_CBH_PROOF.md) and [BH-046](DEC25E_CBH100_PROOF.md) add the remaining seven order-36 exclusions and two order-100 exclusions to the previous 41-point list relative to the fixed public 64-item snapshot. All eight snapshot rows of order 36 are now excluded; **50 of 64** are excluded in this register, with 14 not classified by these audited results. This is not a worldwide open-problem or originality count.
+
+[Five scoped records](DEC25E_CBH_RESULTS.csv) · [Nine distinct point additions](DEC25E_CBH_POINTS.csv) · [Exact replay log](DEC25E_CBH_RECHECK.log) · [Coverage check](verify_cbh_dec25e_coverage.py) · [Circulant atlas](https://gexi-hub.github.io/hadamard-existence-atlas/circulant.html#snapshot-50).
+
+No unrestricted BH/GH conclusions follow from CBH nonexistence. Prior sufficiency, BH-034's large-prime range, and E1 and the prime-once subfamilies are not re-counted as novelty. Full global priority comparison is pending the two unavailable full texts. The frozen V0.1.3 DOI and ordinary BH/GH atlas remain unchanged.
