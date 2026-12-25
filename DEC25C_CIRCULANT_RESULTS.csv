@@ -1,0 +1,5 @@
+id,structure,classification_kind,conditions,statement,priority_status,proof_file
+BH-031,CBH,iff_family,"p odd prime; h>=1","CBH(2p^2,h) exists iff 4p divides h",priority_candidate,DEC25C_CIRCULANT_PROOF_NOTES.md
+BH-032,CBH,iff_family,"p prime; p>3; h>=1","CBH(3p^2,h) exists iff 3p divides h",priority_candidate,DEC25C_CIRCULANT_PROOF_NOTES.md
+BH-033,CBH,necessary_condition_and_even_phase_iff,"p prime; p>=7; h>=1","CBH(4p^2,h) implies p divides h; when h is even existence iff 2p divides h",priority_candidate_restricted_scope,DEC25C_CIRCULANT_PROOF_NOTES.md
+BH-034,CBH,iff_family,"q prime; q>20; a,b>=1; c>=0","CBH(100,2^c*5^a*q^b) exists iff c>=1",public_theory_derived,DEC25C_CIRCULANT_PROOF_NOTES.md
