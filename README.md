@@ -8,6 +8,10 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## 27 December living increment — balanced splittable Hadamard matrices
+
+**[BSHM-001–008](RESEARCH_UPDATE_2026-12-27_BSHM.md)** · [Dedicated BSHM atlas page](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html) · [105×144 partial sign matrix](BSHM144_partial105.csv) · [Complete proof modules and verification archive](DEC27_BSHM_Verification.zip). Three rank-one-block restrictions for odd m, seven fixed OA full-completion exclusions, shared-class restrictions, 3,060 distinct fixed Cayley graphs, and a sharp conditional 38-row result. BSHM(144,66,6,−6) remains open in general. These are separate from ordinary BH/GH or CBH parameters. Historical DOI and files remain unchanged.
+
 ## 26 December circulant proof increment — square endpoints and order400
 
 [BH-052–057](RESEARCH_UPDATE_2026-12-26_CBH.md) · [Featured CBH proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html) · [Full English proof modules and verification files](DEC26_CBH_Verification.zip). The corrected R5 record classifies 4,619 of 4,899 bounded odd-part phase families (not independent novelty counts). In order400, all 508 rows in the bounded list are excluded; odd part1023 and 41 prime pairs remain outside the proved scope. No unrestricted BH exclusion is inferred. The new V0.1.4 archive freezes this corrected increment; the historical DOI is unchanged.
