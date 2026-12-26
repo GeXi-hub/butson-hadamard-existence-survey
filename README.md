@@ -8,6 +8,10 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## 26 December circulant proof increment — square endpoints and order400
+
+[BH-052–057](RESEARCH_UPDATE_2026-12-26_CBH.md) · [Featured CBH proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html) · [Full English proof modules and verification files](DEC26_CBH_Verification.zip). The corrected R5 record classifies 4,619 of 4,899 bounded odd-part phase families (not independent novelty counts). In order400, all 508 rows in the bounded list are excluded; odd part1023 and 41 prime pairs remain outside the proved scope. No unrestricted BH exclusion is inferred. The historical DOI is unchanged here.
+
 ## 26 December living research increment — BH(30,26) and two-prime obstructions
 
 **BH-047–051.** [BH(30,26) standalone certificate](https://gexi-hub.github.io/hadamard-existence-atlas/bh30-26.html) establishes the p=13 case of Conjecture 1 of Czifra–Matolcsi–Szöllősi. The full matrix and 435 row/435 column pairs have been independently checked with exact arithmetic. Also indexed are 66 distinct two-prime nonexistence pairs with arbitrary indicated prime exponent, alongside three general theorem statements. These are not 66 independent theorems.

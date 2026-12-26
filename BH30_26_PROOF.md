@@ -47,3 +47,5 @@ satisfies HH*=30I_30: the diagonal blocks follow from the two Gram identities, a
 
 **Coverage.** Checked the conjecture in the cited paper and searched indexed arXiv, GitHub and Zenodo results for this exact pair on 26 Dec 2026; no earlier direct witness was located in this bounded check. No global first-discovery claim, classification of all BH(30,26) matrices, or assertion about CBH(30,26) is made. The 27,040-class scoped classification is a separate result pending further review.
 
+
+Published bibliographic record of the cited conjecture paper: Czifra, Matolcsi and Szöllősi, *A nonexistence criterion and new constructions for Butson Hadamard matrices*, Journal of Algebraic Combinatorics 64(2), article 29 (2026), [DOI](https://doi.org/10.1007/s10801-026-01584-x). The conjecture locator refers to the cited arXiv version.
