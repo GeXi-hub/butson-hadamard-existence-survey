@@ -1,8 +1,8 @@
 # Butson Hadamard Matrix Existence Survey
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599331.svg)](https://doi.org/10.5281/zenodo.25599331)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660424.svg)](https://doi.org/10.5281/zenodo.25660424)
 
-**Permanent archive:** [V0.1.3](https://doi.org/10.5281/zenodo.25599331) · [All versions](https://doi.org/10.5281/zenodo.25599330) · [Archived GitHub snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/2b84d3fa6b62fb470648d6866bd6fd5ab263bc4b) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+**Latest archive: [V0.1.4](https://doi.org/10.5281/zenodo.25660424)** · Historical archive: [V0.1.3](https://doi.org/10.5281/zenodo.25599331) · [All versions](https://doi.org/10.5281/zenodo.25599330) · [Archived GitHub snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/2b84d3fa6b62fb470648d6866bd6fd5ab263bc4b) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
 **v0.1.3 | Reviewed research archive**
 
@@ -10,7 +10,7 @@ Research result index, mathematical proofs, finite-field certificates and biblio
 
 ## 26 December circulant proof increment — square endpoints and order400
 
-[BH-052–057](RESEARCH_UPDATE_2026-12-26_CBH.md) · [Featured CBH proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html) · [Full English proof modules and verification files](DEC26_CBH_Verification.zip). The corrected R5 record classifies 4,619 of 4,899 bounded odd-part phase families (not independent novelty counts). In order400, all 508 rows in the bounded list are excluded; odd part1023 and 41 prime pairs remain outside the proved scope. No unrestricted BH exclusion is inferred. The historical DOI is unchanged here.
+[BH-052–057](RESEARCH_UPDATE_2026-12-26_CBH.md) · [Featured CBH proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html) · [Full English proof modules and verification files](DEC26_CBH_Verification.zip). The corrected R5 record classifies 4,619 of 4,899 bounded odd-part phase families (not independent novelty counts). In order400, all 508 rows in the bounded list are excluded; odd part1023 and 41 prime pairs remain outside the proved scope. No unrestricted BH exclusion is inferred. The new V0.1.4 archive freezes this corrected increment; the historical DOI is unchanged.
 
 ## 26 December living research increment — BH(30,26) and two-prime obstructions
 

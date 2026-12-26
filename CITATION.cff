@@ -4,8 +4,8 @@ title: "Butson and Generalized Hadamard Matrices: Existence, Constructions and C
 authors:
   - name: "gexi"
     orcid: "https://orcid.org/0009-0009-3316-5622"
-version: "0.1.3"
-date-released: 2026-12-24
-doi: "10.5281/zenodo.25599331"
+version: "0.1.4"
+date-released: 2026-12-26
+doi: "10.5281/zenodo.25660424"
 repository-code: "https://github.com/GeXi-hub/butson-hadamard-existence-survey"
 type: software
