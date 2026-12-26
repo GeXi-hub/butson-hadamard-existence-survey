@@ -8,6 +8,12 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## Featured exact witness — BH(58,10)
+
+[BH-012 standalone construction and proof](https://gexi-hub.github.io/hadamard-existence-atlas/bh58-10.html) · [BH1 matrix](https://gexi-hub.github.io/hadamard-existence-atlas/BH58_10.bh1) · [CSV exponents](https://gexi-hub.github.io/hadamard-existence-atlas/BH58_10_exponents.csv) · [Exact Python verifier](https://gexi-hub.github.io/hadamard-existence-atlas/verify_bh58_10.py).
+
+The independently regenerated witness passed all 1,653 row and 1,653 column pairs using exact cyclotomic polynomial arithmetic. The complete proof, data and verification log are available from the featured page. This is the existing BH-012 result (24 December 2026), now with downloadable evidence, not a new theorem or a new DOI. The whole matrix is not circulant.
+
 ## Circulant Butson classifications — 25 December 2026 (fourth increment)
 
 **BH-035–041:** Seven reviewed register entries (an endpoint extension, five families, and a finite-field-certified point), including **41 distinct snapshot-relative cyclic nonexistence pairs** (40 research candidates and one public-theory overlap). This does not add 41 independent theorems; none is an unrestricted BH nonexistence assertion.
