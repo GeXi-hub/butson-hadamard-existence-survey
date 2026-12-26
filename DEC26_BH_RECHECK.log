@@ -1,0 +1,42 @@
+cert 3 11 2 local minima 0 10 0 46 2 gap 36
+cert 19 7 6 local minima 0 3 0 20 4 36 8 52 12 68 16 84 20 gap 456
+cert 13 11 6 local minima 0 7 0 40 12 72 24 104 36 136 48 168 60 gap 684
+cert 19 11 6 local minima 0 2 0 24 12 46 24 68 36 90 48 112 60 gap 672
+s=2 3 5 W 4
+s=2 3 7 B 17
+s=2 3 11 J 10
+s=2 3 13 W 3
+s=2 3 17 R 5
+s=2 3 19 B 41
+s=2 3 23 W 11
+s=2 3 29 R 241
+s=2 3 31 W 15
+s=2 5 7 B 19
+s=2 5 11 I 
+s=2 5 13 R 181
+fixed s 2 A 16 p,q tested 110 {'I': 38, 'B': 31, 'R': 41}
+fixed s 6 A 144 p,q tested 4970 {'?': 2, 'R': 2338, 'J': 3, 'B': 1263, 'W': 2, 'I': 1362}
+fixed s 7 A 196 p,q tested 9843 {'G': 6329, 'W': 11, 'R': 2239, 'I': 1264}
+fixed s 8 A 256 p,q tested 14412 {'W': 20, 'R': 7346, 'B': 4033, 'I': 3013}
+small A Counter({'R': 36, 'I': 27, 'B': 21, 'G': 21, 'W': 13, 'J': 1})
+small B Counter({'W': 13, 'R': 12, '?': 4, 'B': 4, 'G': 4, 'J': 3, 'I': 3})
+excluding ? 158 orders 65
+excluding ?BG 108 orders 52
+excluding ?BGR 60 orders 43
+small C Counter({'R': 70, 'G': 54, 'I': 51, '?': 35, 'B': 32, 'W': 31})
+excluding ? 238 orders 60
+excluding ?BG 152 orders 59
+excluding ?BGR 82 orders 48
+PASS
+25 36
+61 456
+79 684
+85 672
+rank = 2500 over F_29
+extra [(17, 15, 'S'), (37, 57, 'S'), (50, 87, 'H'), (58, 57, 'D'), (61, 57, 'D'), (65, 51, 'S'), (65, 123, 'S'), (67, 111, 'D'), (76, 111, 'S'), (86, 69, 'D'), (94, 93, 'D')]
+Counter({'R': 70, 'G': 54, 'I': 51, 'B': 32, 'W': 31, '?': 24, 'S': 5, 'D': 5, 'H': 1})
+excluded 249 orders 60
+Counter({'R': 118, 'I': 81, 'G': 79, 'B': 57, 'W': 57, '?': 28, 'S': 5, 'D': 5, 'J': 4, 'H': 1})
+excluded 407 orders 76
+407 exclusions, 76 orders, 28 undecided by these tests
+Verified all seven CSV files and both logs

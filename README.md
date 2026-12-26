@@ -8,6 +8,12 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## 26 December living research increment — BH(30,26) and two-prime obstructions
+
+**BH-047–051.** [BH(30,26) standalone certificate](https://gexi-hub.github.io/hadamard-existence-atlas/bh30-26.html) establishes the p=13 case of Conjecture 1 of Czifra–Matolcsi–Szöllősi. The full matrix and 435 row/435 column pairs have been independently checked with exact arithmetic. Also indexed are 66 distinct two-prime nonexistence pairs with arbitrary indicated prime exponent, alongside three general theorem statements. These are not 66 independent theorems.
+
+[Research increment](RESEARCH_UPDATE_2026-12-26.md) · [Exact proofs](DEC26_BH_PROOF.md) · [Parameter CSV](DEC26_BH_POINTS.csv) · [Reproducible verifier](DEC26_BH_Verification.zip). BH(98,10) is a previously implied existence point, not a new claim. The frozen archive and DOI are unchanged.
+
 ## Featured exact witness — BH(58,10)
 
 [BH-012 standalone construction and proof](https://gexi-hub.github.io/hadamard-existence-atlas/bh58-10.html) · [BH1 matrix](https://gexi-hub.github.io/hadamard-existence-atlas/BH58_10.bh1) · [CSV exponents](https://gexi-hub.github.io/hadamard-existence-atlas/BH58_10_exponents.csv) · [Exact Python verifier](https://gexi-hub.github.io/hadamard-existence-atlas/verify_bh58_10.py).
