@@ -1,8 +1,8 @@
 # Butson Hadamard Matrix Existence Survey
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660424.svg)](https://doi.org/10.5281/zenodo.25660424)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692357.svg)](https://doi.org/10.5281/zenodo.25692357)
 
-**Latest archive: [V0.1.4](https://doi.org/10.5281/zenodo.25660424)** · Historical archive: [V0.1.3](https://doi.org/10.5281/zenodo.25599331) · [All versions](https://doi.org/10.5281/zenodo.25599330) · [Archived GitHub snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/2b84d3fa6b62fb470648d6866bd6fd5ab263bc4b) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+**Latest archive: [V0.1.5](https://doi.org/10.5281/zenodo.25692357)** · Previous [V0.1.4](https://doi.org/10.5281/zenodo.25660424) · Historical archive: [V0.1.3](https://doi.org/10.5281/zenodo.25599331) · [All versions](https://doi.org/10.5281/zenodo.25599330) · [Archived GitHub snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/2b84d3fa6b62fb470648d6866bd6fd5ab263bc4b) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
 **v0.1.3 | Reviewed research archive**
 
@@ -10,7 +10,7 @@ Research result index, mathematical proofs, finite-field certificates and biblio
 
 ## 28 December — cyclic R6 and rank-three structural update
 
-[Research update](RESEARCH_UPDATE_2026-12-28.md) · [five grouped records BH-059–063](DEC28_BH_RESULTS.csv) · [order-400 R6 proof](R6-order400.md) · [rank-three order-32 proof](BH32_RANK3_POINTS.md). The bounded circulant table is now 4,620/4,900 excluded, with all 509 order-400 bounded rows excluded; all 55 two-prime support families are classified. The 280 unclassified bounded rows remain. The new ordinary order-32 results are structural only; the ordinary BH/GH catalog remains at 7,440. Earlier R5 statements and tables below retain their historical scope. Existing historical DOI remains separate until the next snapshot.
+[Research update](RESEARCH_UPDATE_2026-12-28.md) · [five grouped records BH-059–063](DEC28_BH_RESULTS.csv) · [order-400 R6 proof](R6-order400.md) · [rank-three order-32 proof](BH32_RANK3_POINTS.md). The bounded circulant table is now 4,620/4,900 excluded, with all 509 order-400 bounded rows excluded; all 55 two-prime support families are classified. The 280 unclassified bounded rows remain. The new ordinary order-32 results are structural only; the ordinary BH/GH catalog remains at 7,440. Earlier R5 statements and tables below retain their historical scope. The fixed V0.1.5 archive contains these verified research and atlas commits.
 
 ## 27 December — verified order-144 existence
 
