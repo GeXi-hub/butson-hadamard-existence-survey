@@ -1,0 +1,34 @@
+table 5 608
+table 10 120896
+table 15 16
+layers 1 mass25 64 mass30 256
+layers 2 mass25 0 mass30 768
+layers 3 mass25 0 mass30 3520
+layers 4 mass25 384 mass30 24000
+all centroid-zero layers 5 608
+all centroid-zero layers 10 120896
+all centroid-zero layers 15 4186880
+The two residue lists and the reference file agree.
+lifts, representatives, affine images 57216 190 2000
+unpointed (support,directions): [((12, 6), 7), ((13, 6), 28), ((14, 6), 5), ((14, 19), 70), ((18, 31), 46), ((22, 31), 20), ((24, 31), 3), ((26, 31), 4), ((27, 31), 7)]
+pointed spanning: [(19, 980), (31, 2043)]
+full: W support, missing, min rays, count 18 8 13 234
+full: W support, missing, min rays, count 18 10 13 594
+full: W support, missing, min rays, count 22 7 13 578
+full: W support, missing, min rays, count 24 4 16 108
+full: W support, missing, min rays, count 26 3 15 256
+full: W support, missing, min rays, count 27 4 16 156
+full: W support, missing, min rays, count 27 5 16 117
+subsets by size and nullity [((3, 1), 16), ((4, 2), 240), ((5, 3), 432), ((5, 4), 336), ((5, 6), 24)]
+k, subsets, residues, fit, lifts with >=9 points, full 3 16 80 16 0 0
+k, subsets, residues, fit, lifts with >=9 points, full 4 240 6000 240 0 0
+k, subsets, residues, fit, lifts with >=9 points, full 5 792 639000 4920 16512 0
+three values: tables, max cap, survivors 1046 25 0
+margins, tables, cap3, cap4 28 639164 0 5396
+triple count 2242580 initial cap >=26 24052
+failed line conditions or negative remainder 24036
+residual bound 18 count 8
+residual bound 22 count 4
+residual bound 24 count 4
+[('all_slices_have_choices', 304), ('consistent_slices', 48), ('max', np.int64(22)), ('rough', 24052), ('total', 2242580)]
+All finite checks passed.

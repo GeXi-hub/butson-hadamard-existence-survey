@@ -8,6 +8,10 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## 28 December — cyclic R6 and rank-three structural update
+
+[Research update](RESEARCH_UPDATE_2026-12-28.md) · [five grouped records BH-059–063](DEC28_BH_RESULTS.csv) · [order-400 R6 proof](R6-order400.md) · [rank-three order-32 proof](BH32_RANK3_POINTS.md). The bounded circulant table is now 4,620/4,900 excluded, with all 509 order-400 bounded rows excluded; all 55 two-prime support families are classified. The 280 unclassified bounded rows remain. The new ordinary order-32 results are structural only; the ordinary BH/GH catalog remains at 7,440. Earlier R5 statements and tables below retain their historical scope. Existing historical DOI remains separate until the next snapshot.
+
 ## 27 December — verified order-144 existence
 
 **[BSHM-009–010](BSHM144_EXISTENCE.md)** · [Exact complete witness](BSHM144_full.csv) · [Verifier archive](DEC27_BSHM144_Existence_Verification.zip) · [Interactive BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html). A single explicit 144×144 Hadamard matrix verifies BSHM(144,66,6,−6) and its complementary BSHM(144,78,6,−6). The 78 graph normalizations yield exactly 77 distinct graph classes within this construction. The earlier restricted-model obstructions remain valid. The whole family, multiple splitting and projective-plane existence are not inferred; the archive DOI is unchanged. Literature priority is not globally established.
