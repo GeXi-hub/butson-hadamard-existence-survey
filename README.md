@@ -8,9 +8,13 @@
 
 Research result index, mathematical proofs, finite-field certificates and bibliography. Not an exhaustive atlas of all known Butson orders. The emphasis is on finite-field GH constructions and their prime-phase Butson consequences.
 
+## 27 December — verified order-144 existence
+
+**[BSHM-009–010](BSHM144_EXISTENCE.md)** · [Exact complete witness](BSHM144_full.csv) · [Verifier archive](DEC27_BSHM144_Existence_Verification.zip) · [Interactive BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html). A single explicit 144×144 Hadamard matrix verifies BSHM(144,66,6,−6) and its complementary BSHM(144,78,6,−6). The 78 graph normalizations yield exactly 77 distinct graph classes within this construction. The earlier restricted-model obstructions remain valid. The whole family, multiple splitting and projective-plane existence are not inferred; the archive DOI is unchanged. Literature priority is not globally established.
+
 ## 27 December living increment — balanced splittable Hadamard matrices
 
-**[BSHM-001–008](RESEARCH_UPDATE_2026-12-27_BSHM.md)** · [Dedicated BSHM atlas page](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html) · [105×144 partial sign matrix](BSHM144_partial105.csv) · [Complete proof modules and verification archive](DEC27_BSHM_Verification.zip). Three rank-one-block restrictions for odd m, seven fixed OA full-completion exclusions, shared-class restrictions, 3,060 distinct fixed Cayley graphs, and a sharp conditional 38-row result. BSHM(144,66,6,−6) remains open in general. These are separate from ordinary BH/GH or CBH parameters. Historical DOI and files remain unchanged.
+**[BSHM-001–008](RESEARCH_UPDATE_2026-12-27_BSHM.md)** · [Dedicated BSHM atlas page](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html) · [105×144 partial sign matrix](BSHM144_partial105.csv) · [Complete proof modules and verification archive](DEC27_BSHM_Verification.zip). Three rank-one-block restrictions for odd m, seven fixed OA full-completion exclusions, shared-class restrictions, 3,060 distinct fixed Cayley graphs, and a sharp conditional 38-row result. These eight restrictions preceded the later positive construction BSHM-009–010. These are separate from ordinary BH/GH or CBH parameters. Historical DOI and files remain unchanged.
 
 ## 26 December circulant proof increment — square endpoints and order400
 
