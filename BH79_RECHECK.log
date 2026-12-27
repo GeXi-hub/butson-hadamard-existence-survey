@@ -1,0 +1,8 @@
+small supports equal rank: 1419
+support counts: 33600 1022 24
+count tables: 20 distinct support triples: 16
+label arrangements: 32112 survivors: 0
+unique phase counts: [(34, 9, 0)]
+weighted bound row: 0 [None, 7, 40, 72, 104, 136, 168]
+weighted bound row: 1 [0, 0, 12, 24, 36, 48, 60]
+all exact finite checks passed; contradiction 684
