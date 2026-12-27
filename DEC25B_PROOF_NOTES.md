@@ -73,4 +73,4 @@ The verifier establishes $m^2\le Q,\tau^2>(h-1)/\mu_0$, positive factors and str
 
 The original complete character-pattern point files in [GH32](verification/V4_preserved/GH32/points.txt) and [GH64](verification/V4_preserved/GH64/points.txt) are byte-identical to the V7 inputs (SHA-256 respectively `419d52c9b28fc0de38a867fe1112dc73de9463b549c2b9d6811fcf7bb7c029ba` and `b86ed8120cd7222cbb8721af62127246bd1070188e637f544e8736f8b3bc4f6b`). The [new replay](DEC25B_RECHECK.log) checks the numerical comparisons and required domain counts and explicitly rechecks the two GH32 exceptional small-field witnesses. It does not count all point-list entries as independent results or claim a new full replay of their old geometric tests.
 
-Original proof CC BY 4.0, original verification code MIT. ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.
+Original proof CC BY 4.0, original verification code MIT. 

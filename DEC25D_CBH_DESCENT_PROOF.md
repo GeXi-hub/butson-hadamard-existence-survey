@@ -70,4 +70,4 @@ The square-free cyclic multiplier classification follows from Theorem S′ for e
 
 The 29 arithmetic point exclusions plus the separately certified (99,77) are entries of the specified public snapshot. Known phase-divisibility and self-conjugacy obstructions are not counted as original. See the separate coverage audit and exact replay.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. Code MIT; original proofs/data CC BY 4.0; third-party rights remain with their owners.
+ Code MIT; original proofs/data CC BY 4.0; third-party rights remain with their owners.

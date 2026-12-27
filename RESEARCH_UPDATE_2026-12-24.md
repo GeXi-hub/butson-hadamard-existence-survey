@@ -60,4 +60,4 @@ For 1≤s≤15 the only five survivors in this screen are BH(37,35), BH(77,85), 
 
 **Citation:** cite this dated GitHub increment for the five statements; the preceding v0.1.3 DOI 10.5281/zenodo.25599331 only identifies the frozen earlier research version.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+

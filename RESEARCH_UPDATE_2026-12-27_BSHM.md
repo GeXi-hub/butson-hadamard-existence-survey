@@ -32,4 +32,4 @@ The fixed R3 source certificates had 178 verified SHA-256 entries. A fresh repla
 - [Vučičić 2019](https://doi.org/10.21857/ypn4oc88w9) reports 43 Cayley graphs; complete original adjacency data were not available and the 3,060 here are a separately verified sample, not a claim to include or classify all 43.
 - The unrestricted existence question, the unrestricted negative-space sign-basis problem for A and the two-known-special-pair boundary in BSHM-004 remain unresolved here. A focused literature search did not establish direct coverage of the newly scoped bounds, but it is not exhaustive and does not prove worldwide priority.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+
