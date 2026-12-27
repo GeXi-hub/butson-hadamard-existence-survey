@@ -35,4 +35,4 @@ The qualitative asymptotic GH theorem predates this work: [de Launey and Dawson 
 
 For the obstruction method see [Lam and Leung](https://arxiv.org/abs/math/9511209), [Czifra et al.](https://arxiv.org/abs/2511.11230), and [Bruzda et al.](https://arxiv.org/abs/2611.24322). Related prior results may cover particular parameters, and the checked sources do not establish worldwide novelty. The older BH-013–015 remain available with their original scope.
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.

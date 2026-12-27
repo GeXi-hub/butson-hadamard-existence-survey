@@ -57,4 +57,4 @@ The [public E1 theorem](https://github.com/acprk/butson-hadamard-prime-once/blob
 
 The 2025 Leung–Chue–Zhao full text and Meng Zhao's thesis were not obtained; these results are retained as research claims with targeted coverage only. CBH(36,52), CBH(36,56), later $dp^2$ boundary improvements and the full odd-phase $4p^2$ theorem are deferred pending separate proof review. The 36,45 exclusion is separate from these open review items.
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. Code MIT; original proofs/data CC BY 4.0; external sources retain their rights.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. Code MIT; original proofs/data CC BY 4.0; external sources retain their rights.
