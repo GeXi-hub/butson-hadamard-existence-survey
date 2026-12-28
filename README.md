@@ -1,5 +1,9 @@
 # Butson Hadamard Matrix Existence Survey
 
+## 28 December — R9 ordinary BH/GH index recovery
+
+[Proof and attribution audit](BH_R9_RECOVERED_PROOF.md) · [345 BH updates](BH_R9_RECOVERED_POINTS.csv) · [Exact verifier](verify_BH_R9_recovered.py) · [Replay log](BH_R9_RECOVERED_RECHECK.log). Recovered 337 previously unindexed nonexistence pairs and four historical GH/BH constructions; corrected BH(116,355) to nonexistence and BH(25,14), BH(49,10), BH(49,15) to existence by earlier literature. The ordinary atlas now has 7,785 distinct BH/GH records (345 additions, including four separately indexed GH records; four status corrections). Historical verified results, external deductions and direct external coverage are separately attributed. No new DOI, no claim of 345 independent discoveries.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692357.svg)](https://doi.org/10.5281/zenodo.25692357)
 
 **Latest archive: [V0.1.5](https://doi.org/10.5281/zenodo.25692357)** · Previous [V0.1.4](https://doi.org/10.5281/zenodo.25660424) · Historical archive: [V0.1.3](https://doi.org/10.5281/zenodo.25599331) · [All versions](https://doi.org/10.5281/zenodo.25599330) · [Archived GitHub snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/2b84d3fa6b62fb470648d6866bd6fd5ab263bc4b) · [ORCID](https://orcid.org/0009-0009-3316-5622)
