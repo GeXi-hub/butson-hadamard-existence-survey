@@ -1,0 +1,76 @@
+check_all.py: OK
+check_obstruction.py: OK
+crosscheck.py: OK
+make88.py: OK
+verify.py: OK
+H88.txt: OK
+crosscheck_log.txt: OK
+log.txt: OK
+obstruction_log.txt: OK
+unbiased_log.txt: OK
+README.md: OK
+audit_tex_data.py: OK
+verify.py
+BSHM(72,12,12,0) OK
+BSHM(72,12,12,0) OK
+BSHM(72,11,11,-1) OK
+BSHM(120,20,20,0) OK
+BSHM(120,12,12,0) OK
+BSHM(120,19,19,-1) OK
+BSHM(168,28,28,0) OK
+BSHM(168,12,12,0) OK
+BSHM(168,27,27,-1) OK
+BSHM(120,12,12,0) OK
+BSHM(120,20,20,0) OK
+BSHM(120,11,11,-1) OK
+BSHM(200,20,20,0) OK
+BSHM(200,20,20,0) OK
+BSHM(200,19,19,-1) OK
+BSHM(280,28,28,0) OK
+BSHM(280,20,20,0) OK
+BSHM(280,27,27,-1) OK
+BSHM(168,12,12,0) OK
+BSHM(168,28,28,0) OK
+BSHM(168,11,11,-1) OK
+BSHM(280,20,20,0) OK
+BSHM(280,28,28,0) OK
+BSHM(280,19,19,-1) OK
+BSHM(392,28,28,0) OK
+BSHM(392,28,28,0) OK
+BSHM(392,27,27,-1) OK
+BSHM(20,3,3,-1) OK
+BSHM(28,3,3,-1) OK
+BSHM(36,3,3,-1) OK
+BSHM(44,3,3,-1) OK
+BSHM(88,7,7,-1) OK
+All 700 correlations and all margins verified.
+BSHM(88,7,7,-1) OK
+BSHM(88,7,7,-1) OK
+Seven closed quadruples in each direction verified.
+BSHM(168,7,7,-1) OK
+BSHM(504,7,7,-1) OK
+BSHM(392,7,7,-1) OK
+BSHM(240,15,15,-1) OK
+BSHM(720,15,15,-1) OK
+BSHM(1452,11,11,-1) OK
+BSHM(396,11,11,-1) OK
+BSHM(168,7,7,-1) OK
+BSHM(280,7,7,-1) OK
+BSHM(504,7,7,-1) OK
+BSHM(952,7,7,-1) OK
+JLS Table 5: [(72, 12, 12, 0), (120, 12, 12, 0), (120, 20, 20, 0), (168, 12, 12, 0), (168, 28, 28, 0), (200, 20, 20, 0), (280, 20, 20, 0), (280, 28, 28, 0), (392, 28, 28, 0)]
+JLS Table 6: [(20, 3, 3, -1), (28, 3, 3, -1), (36, 3, 3, -1), (44, 3, 3, -1), (72, 11, 11, -1), (88, 7, 7, -1), (120, 11, 11, -1), (120, 19, 19, -1), (168, 27, 27, -1), (200, 19, 19, -1), (280, 27, 27, -1)]
+check_all.py
+q=5, order=100: U,V,W Hadamard, U^T V=10W (10000 cross entries checked).
+q=7, order=196: U,V,W Hadamard, U^T V=14W (38416 cross entries checked).
+q=9, order=324: U,V,W Hadamard, U^T V=18W (104976 cross entries checked).
+check_obstruction.py
+Graph 1: rank_5(A)=31, Sw=10w, c^T S c=125.
+Graph 2: rank_5(A)=31, Sw=10w, c^T S c=125.
+Graph 3: rank_5(A)=33, Sw=10w, c^T S c=125.
+Graph 4: rank_5(A)=37, Sw=10w, c^T S c=125.
+crosscheck.py
+Dense integer products: both JLS lists checked; 9 + 11.
+Exact real and imaginary products verified for orders 100 50
+Exact real and imaginary products verified for orders 196 98
+Exact real and imaginary products verified for orders 324 162

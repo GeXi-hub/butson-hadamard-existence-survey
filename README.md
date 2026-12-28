@@ -1,5 +1,9 @@
 # Butson Hadamard Matrix Existence Survey
 
+## 28 December — BSHM V10 historical result recovery
+
+[Six grouped results BSHM-011–016](BSHM_RESULTS.csv) · [Strict proof supplement](BSHM_V10_RECOVERY.md) · [20 resolved JLS parameters and remaining case](BSHM_V10_POINTS.csv) · [Exact witnesses and verifier](BSHM_V10_VERIFICATION.zip) · [Replay log](BSHM_V10_RECHECK.log). Includes the explicit order-88 double split, the paired multiplication and orthogonal-design families, and two unbiased matrices at each of real orders 100/196/324 and quaternary orders 50/98/162. The known upper bounds and earlier-method deductions are credited separately; the four restricted Gram obstructions are not general nonexistence. No new DOI.
+
 ## 28 December — R9 ordinary BH/GH index recovery
 
 [Proof and attribution audit](BH_R9_RECOVERED_PROOF.md) · [345 BH updates](BH_R9_RECOVERED_POINTS.csv) · [Exact verifier](verify_BH_R9_recovered.py) · [Replay log](BH_R9_RECOVERED_RECHECK.log). Recovered 337 previously unindexed nonexistence pairs and four historical GH/BH constructions; corrected BH(116,355) to nonexistence and BH(25,14), BH(49,10), BH(49,15) to existence by earlier literature. The ordinary atlas now has 7,785 distinct BH/GH records (345 additions, including four separately indexed GH records; four status corrections). Historical verified results, external deductions and direct external coverage are separately attributed. No new DOI, no claim of 345 independent discoveries.
