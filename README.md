@@ -1,5 +1,9 @@
 # Butson Hadamard Matrix Existence Survey
 
+## 30 December — related verified supplementary results
+
+[Barker–Golay correspondence](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/BARKER_GOLAY_CORRESPONDENCE.md): reversible correspondence at specified lengths 3 and 11. This is a sequence-theoretic supplement, not new BH/CBH parameter claims or a general exclusion. The [fixed dated supplementary archive](https://doi.org/10.5281/zenodo.25791844) includes proof notes, exact programs and checksums. See the [central result register](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/HISTORICAL_RESULTS_2026-12-30.md). Prior release counts and DOIs remain unchanged.
+
 ## 28 December — BSHM V10 historical result recovery
 
 [Six grouped results BSHM-011–016](BSHM_RESULTS.csv) · [Strict proof supplement](BSHM_V10_RECOVERY.md) · [20 resolved JLS parameters and remaining case](BSHM_V10_POINTS.csv) · [Exact witnesses and verifier](BSHM_V10_VERIFICATION.zip) · [Replay log](BSHM_V10_RECHECK.log). Includes the explicit order-88 double split, the paired multiplication and orthogonal-design families, and two unbiased matrices at each of real orders 100/196/324 and quaternary orders 50/98/162. The known upper bounds and earlier-method deductions are credited separately; the four restricted Gram obstructions are not general nonexistence. No new DOI.
