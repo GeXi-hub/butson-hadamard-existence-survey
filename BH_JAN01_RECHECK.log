@@ -1,0 +1,36 @@
+25 (16, 9, 0) (15, 21)
+40 (27, 13, 0) (14, 91)
+68 (52, 13, 3) (30, 174)
+31 (24, 4, 3) (105, 156)
+All 68 choices excluded.
+multiplicities = [(31, 2, 2, 6, 2, 6, 6), (31, 6, 6, 2, 6, 2, 2)]
+records = 545
+negative coefficient sum = -2112
+lower bound = -351384000  > right side = -9999999999956
+Verified.
+candidates 32328, uncovered 720
+depth 0 nodes 1
+depth 1 nodes 912
+depth 2 nodes 77040
+depth 3 nodes 649728
+depth 4 nodes 266976
+depth 5 nodes 0
+depth 6 nodes 0
+depth 7 nodes 0
+depth 8 nodes 0
+depth 9 nodes 0
+depth 10 nodes 0
+depth 11 nodes 0
+depth 12 nodes 0
+depth 13 nodes 0
+depth 14 nodes 0
+depth 15 nodes 0
+depth 16 nodes 0
+depth 17 nodes 0
+depth 18 nodes 0
+depth 19 nodes 0
+depth 20 nodes 0
+depth 21 nodes 0
+depth 22 nodes 0
+depth 23 nodes 0
+depth 24 nodes 0

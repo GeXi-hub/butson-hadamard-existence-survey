@@ -1,0 +1,6 @@
+190 signed perfect matchings; 17,955 pair tests: [(0, 15156), (2, 1708), (4, 896), (6, 100), (10, 95)]
+Full matrix: 79,800 row and 79,800 column pairs, all orthogonal.
+190-row split: [(-10, 39900), (10, 39900)]
+210-row split: [(-10, 39900), (10, 39900)]
+SHA256 (400 lines of signs, LF): aff5bba6cc4254c5cdb60ac852ce6ba4526d177475bb5d7d7095cbe6c3aebbc2
+PASS

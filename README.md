@@ -1,4 +1,10 @@
 # Butson Hadamard Matrix Existence Survey
+## 1 January 2027 — ordinary BH nonexistence
+[Research update](RESEARCH_UPDATE_2027-01-01_BH.md) · [BH-064–067 grouped statements](JAN01_BH_RESULTS.csv) · [Five additional base-parameter records](JAN01_BH_POINTS.csv) · [Complete mathematical proofs](BH_JAN01_PROOF.md) · [Exact programs and replay](JAN01_BH_VERIFICATION.zip). The unified two-prime-sum theorem extends the already indexed BH-020 only in smaller-prime branches beyond known cases. The five base-order exclusions have arbitrary larger-prime phase powers. No circulant or BSHM status is changed by this ordinary BH increment; no global priority claim.
+
+## 1 January 2027 — verified order-400 existence
+**[BSHM-017](BSHM400_EXISTENCE.md)** · [Complete matrix](BSHM400_full.txt) · [Integer CSV](BSHM400_full.csv) · [Exact verifier](verify_bshm400.py) · [Replay](BSHM400_RECHECK.log) · [BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html). One real Hadamard matrix of order 400 establishes BSHM(400,190,10,−10) and its complementary BSHM(400,210,10,−10), using 190 mutually orthogonal signed perfect matchings on 20 vertices. JLS (2023), Table 2 lists the first parameter as unresolved. All 79,800 unordered row and column pairs and both complementary splits were exactly checked. This is one grouped BSHM existence result, separate from ordinary BH/GH and CBH counts; no global priority or complete family claim.
+
 
 ## 30 December — related verified supplementary results
 
