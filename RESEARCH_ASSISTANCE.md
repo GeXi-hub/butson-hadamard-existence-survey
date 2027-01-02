@@ -1,3 +1,3 @@
-# Research assistance
+# Research records and verification
 
-ChatGPT assisted with organizing research records, developing and running verification programs, literature searches, and archive preparation.
+Research results, source references, and available verification materials are documented in this repository. See [README.md](README.md).

@@ -174,7 +174,7 @@ Related repository: [complex-hadamard-matrix-results](https://github.com/GeXi-hu
 
 ## Citation and licensing
 
-Author attribution: **gexi**. Cite the exact version and result ID using [CITATION.cff](CITATION.cff). Original code: [MIT](LICENSE-CODE); original proofs and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights retained. [ChatGPT assistance](RESEARCH_ASSISTANCE.md) is disclosed separately.
+Author attribution: **gexi**. Cite the exact version and result ID using [CITATION.cff](CITATION.cff). Original code: [MIT](LICENSE-CODE); original proofs and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights retained.
 
 ## Live circulant update — 25 December 2026 (fifth increment)
 
