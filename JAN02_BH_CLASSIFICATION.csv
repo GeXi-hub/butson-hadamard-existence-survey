@@ -1,0 +1,2 @@
+id,statement,scope,coverage,source,fixed_archive
+BHC-009,"BH(30,26): exactly 1040 monomial equivalence classes in the specified bordered family; at least 1040 classes overall",Ordinary row and column monomial equivalence only; 24 normalized function pairs; 4056 distinct pairs; 52 orbits of size 2 and 988 of size 4; not global exact class count; BH-047 existence is not recounted,scoped classification; worldwide priority not established,RESEARCH_UPDATE_2027-01-02_BH.md,https://doi.org/10.5281/zenodo.25889109
